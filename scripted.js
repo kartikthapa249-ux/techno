@@ -1,0 +1,48 @@
+// // const pBox = document.querySelector(".parallax-box");
+// // const pImg = pBox.querySelector("img");
+
+// // function moveImage() {
+// //     const rect = pBox.getBoundingClientRect();
+// //     const vh = window.innerHeight;
+
+// //     // 0 = box abhi screen ke neeche se aa raha hai, 1 = upar se nikal gaya
+// //     let progress = (vh - rect.top) / (vh + rect.height);
+// //     progress = Math.min(1, Math.max(0, progress));
+
+// //     const extra = pImg.offsetHeight - pBox.offsetHeight;   // photo ka extra hissa
+// //     pImg.style.transform = `translateY(${-extra * progress}px)`;
+// // }
+
+// // window.addEventListener("scroll", moveImage, { passive: true });
+// // window.addEventListener("resize", moveImage);
+// // moveImage();
+
+
+
+  const heroSwiper = new Swiper('.slider', {
+    wrapperClass: 'slides-track',
+    slideClass: 'slide',
+    loop: true,
+    grabCursor: true,
+    autoplay: { delay: 4000, disableOnInteraction: false },
+    pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+    },
+});
+     var swiper = new Swiper('.ring-row', {
+        // wrapperClass: 'slides-track',
+        slideClass: 'swap-box',
+        slidesPerView: 4,
+        centeredSlides: true,
+        spaceBetween: 30,
+        grabCursor: true,
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+      });
