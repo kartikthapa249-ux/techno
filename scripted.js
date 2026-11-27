@@ -30,6 +30,18 @@
         clickable: true,
     },
 });
+
+const pressThumbs = new Swiper('.press-thumbs', {
+    slidesPerView: 6,
+    spaceBetween: 24,
+    // watchSlidesProgress: true,
+});
+
+const pressCopy = new Swiper('.press-copy-swiper', {
+    slidesPerView: 1,
+    loop: true,
+    thumbs: { swiper: pressThumbs },
+});
      var swiper = new Swiper('.ring-row', {
         // wrapperClass: 'slides-track',
         slideClass: 'swap-box',

@@ -744,3 +744,61 @@ a:hover {
     font-family: Karla, sans-serif;
     font-size: 14px;
 }
+
+.press-section {
+    padding: 72px 24px;
+    text-align: center;
+    background: #f7f5f1;
+}
+
+.press-label {
+    margin: 0 0 24px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.press-copy-swiper {
+    max-width: 700px;
+    margin: 0 auto 36px;
+}
+
+.press-copy-swiper .swiper-slide {
+    display: grid;
+    min-height: 48px;
+    place-items: center;
+}
+
+.press-copy-swiper p {
+    margin: 0;
+    color: #333;
+    font-family: "DM Sans", sans-serif;
+    font-size: 24px;
+    line-height: 1.4;
+}
+
+.press-thumbs {
+    max-width: 1200px;
+    padding: 12px 0;
+}
+
+.press-thumbs .swiper-slide {
+    display: grid;
+    min-height: 76px;
+    place-items: center;
+    cursor: pointer;
+    opacity: 0.55;
+    transition: opacity 180ms ease;
+}
+
+.press-thumbs .swiper-slide-thumb-active,
+.press-thumbs .swiper-slide:hover {
+    opacity: 1;
+}
+
+.press-thumbs img {
+    width: min(100%, 150px);
+    max-height: 64px;
+    object-fit: contain;
+}
