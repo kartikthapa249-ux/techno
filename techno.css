@@ -1025,3 +1025,187 @@ a:hover {
     text-transform: uppercase;        
     /* white-space: nowrap;              */
 }
+
+.kali {
+    background: #fbfaf9;
+    color: #242323;
+}
+
+.kali-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    min-height: 100vh;
+}
+
+.kali-promo {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.kali-box {
+    position: absolute;
+    inset: 0;
+}
+
+.kali-box img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+}
+
+.kali-promo::before,
+.kali-promo::after {
+    position: absolute;
+    z-index: 1;
+    width: clamp(16px, 1.5vw, 28px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #fff;
+    content: "";
+}
+
+.kali-promo::before {
+    top: 25%;
+    left: 54%;
+}
+
+.kali-promo::after {
+    top: 62%;
+    left: 37%;
+}
+
+.kali-text {
+    display: none;
+}
+
+.kali-shop {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 16vh clamp(24px, 3.3vw, 60px) 28px;
+}
+
+.kali-shop h2 {
+    margin: 0 0 5vh;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    text-align: center;
+}
+
+.kali-products {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(14px, 2vw, 38px);
+}
+
+.kali-product {
+    min-width: 0;
+    text-align: center;
+}
+
+.kali-swap-box {
+    position: relative;
+    aspect-ratio: 5 / 6;
+    overflow: hidden;
+    background: #efedec;
+}
+
+.kali-swap-box img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 400ms ease;
+}
+
+.kali-swap-box img:nth-child(2) {
+    opacity: 0;
+}
+
+.kali-swap-box:hover img:nth-child(2) {
+    opacity: 1;
+}
+
+.kali-badges {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.kali-badges span {
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: #d6cadd;
+    color: #25222a;
+    font-size: 14px;
+    line-height: 1;
+}
+
+.kali-badges .preorder {
+    background: #705846;
+    color: #fff;
+}
+
+.kali-swap-box .add-cart {
+    opacity: 0;
+    transition: opacity 180ms ease;
+}
+
+.kali-swap-box:hover .add-cart,
+.kali-swap-box:focus-within .add-cart {
+    opacity: 1;
+}
+
+.kali-info {
+    padding: 12px 0;
+}
+
+.kali-info .name {
+    font-size: 16px;
+    line-height: 1.35;
+}
+
+.kali-info .price {
+    margin-top: 6px;
+    color: #777;
+}
+
+.kali-info .swatches {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.kali-info .swatches span {
+    display: block;
+    width: 22px;
+    height: 22px;
+    border: 1px solid #aaa;
+    border-radius: 50%;
+}
+
+.kali-info .swatches .gold {
+    outline: 2px solid #d6aa22;
+    outline-offset: 2px;
+    background: #e8b82e;
+}
+
+.kali-info .swatches .silver {
+    border-color: #ccc;
+    background: #ccc;
+}
