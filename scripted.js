@@ -34,12 +34,24 @@
 const pressThumbs = new Swiper('.press-thumbs', {
     slidesPerView: 6,
     spaceBetween: 24,
-    // watchSlidesProgress: true,
+    watchSlidesProgress: true,
 });
 
 const pressCopy = new Swiper('.press-copy-swiper', {
     slidesPerView: 1,
     loop: true,
+     effect: 'creative',
+    creativeEffect: {
+        prev: {
+            opacity: 0,
+            translate: [0, '-40%', 0],    
+        },
+        next: {
+            opacity: 0,
+            translate: [0, '40%', 0],   
+        },
+    },  
+    speed: 500, 
     thumbs: { swiper: pressThumbs },
 });
      var swiper = new Swiper('.ring-row', {
@@ -53,8 +65,26 @@ const pressCopy = new Swiper('.press-copy-swiper', {
           el: '.swiper-pagination',
           clickable: true,
         },
-        navigation: {
-          nextEl: '.swiper-button-next',
-          prevEl: '.swiper-button-prev',
-        },
+        // navigation: {
+        //   nextEl: '.swiper-button-next',
+        //   prevEl: '.swiper-button-prev',
+        // },
       });
+
+    //  var swiper = new Swiper('.multi-track', {
+    //   wrapperClass:'multi-text',
+    //   slideClass: 'multi-text-row',
+    //     // spaceBetween: 10,
+    //     slidesPerView: 10,
+    //     freeMode: true,
+    //     watchSlidesProgress: true,
+    //   });
+    //   var swiper2 = new Swiper('.multi-collage', {
+    //       wrapperClass:'multi-wrapper',
+    //   slideClass: 'multi-img',
+    //   slidesPerView: 1,
+    //     // spaceBetween: 10,
+    //     thumbs: {
+    //       swiper: multi-track
+    //     },
+    //   });
