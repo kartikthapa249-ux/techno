@@ -1328,3 +1328,448 @@ a:hover {
     text-align: center;
     white-space: normal;
 }
+
+.zoom {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    min-height: 100svh;
+    background: #fcfbf9;
+}
+
+.zoom-products-panel {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 48px clamp(40px, 6vw, 88px);
+}
+
+.zoom-promo {
+    margin: 0 0 32px;
+    font-family: Karla, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.zoom-viewport {
+    width: min(100%, 460px);
+    overflow: hidden;
+}
+
+.zoom-viewport .zoom-pagination {
+    position: static;
+    width: 100%;
+    margin-top: 12px;
+}
+
+.zoom-pagination .swiper-pagination-bullet {
+    background: #242323;
+    opacity: 0.28;
+}
+
+.zoom-pagination .swiper-pagination-bullet-active {
+    opacity: 1;
+}
+
+.zoom-track {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.zoom-box {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition-property: transform;
+}
+
+.zoom-image {
+    position: relative;
+    display: flex;
+    flex: 0 0 100%;
+    flex-direction: column;
+    min-width: 0;
+    background: #efeeec;
+    color: #242323;
+    text-align: center;
+    text-decoration: none;
+}
+
+.zoom-photo {
+    position: relative;
+    display: block;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+}
+
+.zoom-photo.swiper-zoom-container {
+    display: block;
+    height: auto;
+}
+
+.zoom-photo img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 400ms ease, transform 700ms ease;
+}
+
+.zoom-photo img:nth-child(2) {
+    opacity: 0;
+}
+
+.zoom-image:hover .zoom-photo img:first-child {
+    transform: scale(1.06);
+}
+
+.zoom-image:hover .zoom-photo img:nth-child(2) {
+    opacity: 1;
+}
+
+.zoom-info {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 13px 10px;
+    font-size: 16px;
+}
+
+.zoom-price {
+    color: #777;
+}
+
+.zoom-products-panel .zoom-control {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    display: grid;
+    width: 48px;
+    aspect-ratio: 1;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    color: #242323;
+    cursor: pointer;
+    transform: translateY(-50%);
+}
+
+.zoom-products-panel .zoom-control::after {
+    display: none;
+}
+
+.zoom-products-panel .zoom-control:hover {
+    background: #242323;
+    color: #fff;
+}
+
+.zoom-products-panel .zoom-control:disabled,
+.zoom-products-panel .zoom-control.swiper-button-disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+
+.zoom-products-panel .zoom-prev {
+    left: clamp(10px, 2vw, 24px);
+    right: auto;
+}
+
+.zoom-products-panel .zoom-next {
+    right: clamp(10px, 2vw, 24px);
+    left: auto;
+}
+
+.zoom-hero {
+    position: relative;
+    display: grid;
+    min-width: 0;
+    min-height: 100vh;
+    overflow: hidden;
+    place-items: center;
+    color: #fff;
+    text-align: center;
+}
+
+.zoom-hero::after {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.28);
+    content: "";
+}
+
+.zoom-hero > img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.zoom-hero-copy {
+    position: relative;
+    z-index: 1;
+    width: min(92%, 760px);
+    padding: 32px;
+    font-family: "DM Sans", Arial, sans-serif;
+    text-shadow: 0 1px 12px rgba(0, 0, 0, 0.24);
+}
+
+.zoom-hero-copy h2 {
+    margin: 0 0 28px;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: clamp(32px, 3vw, 52px);
+    font-weight: 700;
+}
+
+.zoom-hero-copy p {
+    margin: 0 auto 38px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.zoom-hero-copy a {
+    display: inline-block;
+    padding: 12px 22px;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    color: inherit;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+}
+.social-proof {
+    padding: clamp(56px, 6vw, 96px) clamp(24px, 3.3vw, 60px) 72px;
+    background: #fff;
+    color: #242323;
+}
+
+.social-proof__inner {
+    width: min(100%, 1680px);
+    margin: 0 auto;
+}
+
+.social-proof__heading {
+    margin-bottom: 36px;
+    font-family: Arial, sans-serif;
+}
+
+.social-proof__heading p {
+    margin: 0 0 6px;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.social-proof__heading h2 {
+    margin: 0;
+    font-size: clamp(20px, 1.5vw, 24px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.social-proof__gallery {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(16px, 2.1vw, 38px);
+}
+
+.social-proof__image {
+    aspect-ratio: 1;
+    overflow: hidden;
+    background: #f0eeeb;
+}
+
+.social-proof__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 500ms ease;
+}
+
+.social-proof__image:hover img {
+    transform: scale(1.06);
+}
+
+.social-proof__values {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1160px;
+    margin: clamp(52px, 4vw, 72px) auto 0;
+    padding: 0;
+    list-style: none;
+}
+
+.social-proof__value {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.social-proof__icon {
+    display: block;
+    height: 36px;
+    margin-bottom: 24px;
+    font-size: 32px;
+    line-height: 36px;
+}
+
+.social-proof__value h3 {
+    margin: 0 0 12px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.social-proof__value p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.45;
+}
+
+.wear-moment-banner {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    min-height: clamp(560px, 42vw, 760px);
+    overflow: hidden;
+    place-items: center;
+    background: #d7d0c8;
+    color: #fff;
+    text-align: center;
+}
+
+.wear-moment-banner__image {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 54%;
+}
+
+.wear-moment-banner::after {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: rgba(0, 0, 0, 0.14);
+    content: "";
+}
+
+.wear-moment-banner__sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.wear-moment-banner__marquee {
+    position: absolute;
+    top: 46%;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    transform: translateY(-50%);
+}
+
+.wear-moment-banner__track {
+    display: flex;
+    width: max-content;
+    align-items: center;
+    gap: clamp(28px, 3vw, 56px);
+    animation: ticker-scroll 24s linear infinite;
+}
+
+.wear-moment-banner__track span {
+    color: #efb8ca;
+    font-family: "Bricolage Grotesque", Arial, sans-serif;
+    font-size: clamp(52px, 6.2vw, 112px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.wear-moment-banner__content {
+    position: absolute;
+    right: 20px;
+    bottom: 8%;
+    left: 20px;
+    z-index: 1;
+    margin: 0 auto;
+}
+
+.wear-moment-banner__content p {
+    max-width: 760px;
+    margin: 0 auto;
+    font-size: clamp(16px, 1.15vw, 20px);
+    line-height: 1.3;
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
+.wear-moment-banner__content a {
+    display: inline-block;
+    margin-top: 26px;
+    padding: 14px 24px;
+    border-radius: 999px;
+    background: #fff;
+    color: #171717;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+}
+
+.wear-moment-banner__content a:hover {
+    opacity: 0.88;
+}
+
+@media (max-width: 600px) {
+    .wear-moment-banner {
+        min-height: 560px;
+    }
+
+    .wear-moment-banner__marquee {
+        top: 40%;
+    }
+
+    .wear-moment-banner__content {
+        bottom: 7%;
+    }
+
+    .wear-moment-banner__content p {
+        max-width: 440px;
+    }
+
+    .wear-moment-banner__content a {
+        margin-top: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wear-moment-banner__track {
+        animation: none;
+    }
+}

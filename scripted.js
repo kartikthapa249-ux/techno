@@ -54,22 +54,20 @@ const pressCopy = new Swiper('.press-copy-swiper', {
     speed: 500, 
     thumbs: { swiper: pressThumbs },
 });
-     var swiper = new Swiper('.ring-row', {
-        // wrapperClass: 'slides-track',
+const ringRow = document.querySelector('.ring-row');
+if (ringRow && ringRow.querySelector('.swiper-wrapper')) {
+    new Swiper(ringRow, {
         slideClass: 'swap-box',
         slidesPerView: 4,
         centeredSlides: true,
         spaceBetween: 30,
         grabCursor: true,
         pagination: {
-          el: '.swiper-pagination',
-          clickable: true,
+            el: '.swiper-pagination',
+            clickable: true,
         },
-        // navigation: {
-        //   nextEl: '.swiper-button-next',
-        //   prevEl: '.swiper-button-prev',
-        // },
-      });
+    });
+}
 
     //  var swiper = new Swiper('.multi-track', {
     //   wrapperClass:'multi-text',
@@ -88,3 +86,19 @@ const pressCopy = new Swiper('.press-copy-swiper', {
     //       swiper: multi-track
     //     },
     //   });
+
+     var zoomin = new Swiper('.zoom-track', {
+       wrapperClass: 'zoom-box',
+        slideClass: 'zoom-image',
+        slidesPerView: 1,
+        grabCursor: true,
+        zoom: true,
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+        // pagination: {
+        //   el: '.zoom-pagination',
+        //   clickable: true,
+        // },
+      });
