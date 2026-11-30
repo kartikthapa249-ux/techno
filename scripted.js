@@ -17,9 +17,7 @@
 // // window.addEventListener("resize", moveImage);
 // // moveImage();
 
-
-
-  const heroSwiper = new Swiper('.slider', {
+const heroSwiper = new Swiper('.slider', {
     wrapperClass: 'slides-track',
     slideClass: 'slide',
     loop: true,
@@ -51,9 +49,10 @@ const pressCopy = new Swiper('.press-copy-swiper', {
             translate: [0, '40%', 0],   
         },
     },  
-    speed: 500, 
+    // speed: 500, 
     thumbs: { swiper: pressThumbs },
 });
+
 const ringRow = document.querySelector('.ring-row');
 if (ringRow && ringRow.querySelector('.swiper-wrapper')) {
     new Swiper(ringRow, {
@@ -69,25 +68,7 @@ if (ringRow && ringRow.querySelector('.swiper-wrapper')) {
     });
 }
 
-    //  var swiper = new Swiper('.multi-track', {
-    //   wrapperClass:'multi-text',
-    //   slideClass: 'multi-text-row',
-    //     // spaceBetween: 10,
-    //     slidesPerView: 10,
-    //     freeMode: true,
-    //     watchSlidesProgress: true,
-    //   });
-    //   var swiper2 = new Swiper('.multi-collage', {
-    //       wrapperClass:'multi-wrapper',
-    //   slideClass: 'multi-img',
-    //   slidesPerView: 1,
-    //     // spaceBetween: 10,
-    //     thumbs: {
-    //       swiper: multi-track
-    //     },
-    //   });
-
-     var zoomin = new Swiper('.zoom-track', {
+var zoomin = new Swiper('.zoom-track', {
        wrapperClass: 'zoom-box',
         slideClass: 'zoom-image',
         slidesPerView: 1,
