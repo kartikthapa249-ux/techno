@@ -197,6 +197,23 @@ a:hover {
     justify-self: end;
 }
 
+.nav-right a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-right svg {
+    display: block;
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.25;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
 .sale {
     color: #ef4444;
 }
@@ -374,12 +391,26 @@ a:hover {
 
 
 .collection a{
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
     font-size: 14px;
     font-family: "DM Sans", sans-serif ;
-    margin-top: 10px 0 0;
+    margin-top: 10px;
     color: #000000c8;
     margin-bottom: 20px;
-    transition:  0.3s ease;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.collection a::after {
+    width: 6px;
+    height: 6px;
+    border-top: 1px solid currentColor;
+    border-right: 1px solid currentColor;
+    content: "";
+    transform: rotate(45deg);
 }
 
 .collection a:hover{
@@ -1367,16 +1398,7 @@ a:hover {
     width: 100%;
     margin-top: 12px;
 }
-
-.zoom-pagination .swiper-pagination-bullet {
-    background: #242323;
-    opacity: 0.28;
-}
-
-.zoom-pagination .swiper-pagination-bullet-active {
-    opacity: 1;
-}
-
+x
 .zoom-track {
     position: relative;
     width: 100%;
@@ -1462,10 +1484,22 @@ a:hover {
     border: 0;
     border-radius: 50%;
     background: #fff;
-    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    /* box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08); */
     color: #242323;
     cursor: pointer;
     transform: translateY(-50%);
+}
+
+@media (hover: hover) {
+    .zoom-products-panel .zoom-control {
+        opacity: 0;
+        transition: opacity 180ms ease, background-color 180ms ease, color 180ms ease;
+    }
+
+    .zoom-products-panel:hover .zoom-control,
+    .zoom-products-panel:focus-within .zoom-control {
+        opacity: 1;
+    }
 }
 
 .zoom-products-panel .zoom-control::after {
@@ -1473,8 +1507,8 @@ a:hover {
 }
 
 .zoom-products-panel .zoom-control:hover {
-    background: #242323;
-    color: #fff;
+    background: white;
+    color: black;
 }
 
 .zoom-products-panel .zoom-control:disabled,
@@ -1492,6 +1526,8 @@ a:hover {
     right: clamp(10px, 2vw, 24px);
     left: auto;
 }
+
+
 
 .zoom-hero {
     position: relative;
@@ -1526,20 +1562,21 @@ a:hover {
     z-index: 1;
     width: min(92%, 760px);
     padding: 32px;
-    font-family: "DM Sans", Arial, sans-serif;
+    font-family: "Bricolage Grotesque", sans-serif;
     text-shadow: 0 1px 12px rgba(0, 0, 0, 0.24);
 }
 
 .zoom-hero-copy h2 {
     margin: 0 0 28px;
     font-family: "Bricolage Grotesque", sans-serif;
-    font-size: clamp(32px, 3vw, 52px);
+    font-size: 48px;
     font-weight: 700;
 }
 
 .zoom-hero-copy p {
     margin: 0 auto 38px;
-    font-size: 16px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
     line-height: 1.5;
 }
 
@@ -1550,6 +1587,7 @@ a:hover {
     border-radius: 999px;
     color: inherit;
     font-size: 14px;
+    font-family: Karla, sans-serif;
     letter-spacing: 0.04em;
     text-decoration: none;
 }
@@ -1566,7 +1604,7 @@ a:hover {
 
 .social-proof__heading {
     margin-bottom: 36px;
-    font-family: Arial, sans-serif;
+    font-family: Karla, sans-serif;
 }
 
 .social-proof__heading p {
@@ -1577,7 +1615,8 @@ a:hover {
 
 .social-proof__heading h2 {
     margin: 0;
-    font-size: clamp(20px, 1.5vw, 24px);
+    font-size: 20px;
+    font-family: "Bricolage Grotesque", sans-serif;
     font-weight: 700;
     line-height: 1.2;
 }
@@ -1623,16 +1662,20 @@ a:hover {
     text-align: center;
 }
 
-.social-proof__icon {
+.social-proof__value > svg {
     display: block;
+    width: 36px;
     height: 36px;
     margin-bottom: 24px;
-    font-size: 32px;
-    line-height: 36px;
+    fill: none;
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 .social-proof__value h3 {
     margin: 0 0 12px;
+    font-family: "Bricolage Grotesque", sans-serif;
     font-size: 16px;
     font-weight: 700;
     line-height: 1.25;
@@ -1640,7 +1683,8 @@ a:hover {
 
 .social-proof__value p {
     margin: 0;
-    font-size: 16px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
     line-height: 1.45;
 }
 
@@ -1675,16 +1719,6 @@ a:hover {
     content: "";
 }
 
-.wear-moment-banner__sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    clip-path: inset(50%);
-    white-space: nowrap;
-}
-
 .wear-moment-banner__marquee {
     position: absolute;
     top: 46%;
@@ -1705,7 +1739,7 @@ a:hover {
 .wear-moment-banner__track span {
     color: #efb8ca;
     font-family: "Bricolage Grotesque", Arial, sans-serif;
-    font-size: clamp(52px, 6.2vw, 112px);
+    font-size: 90px;
     font-weight: 700;
     letter-spacing: -0.02em;
     line-height: 1;
@@ -1722,9 +1756,10 @@ a:hover {
 }
 
 .wear-moment-banner__content p {
-    max-width: 760px;
+    max-width: 620px;
     margin: 0 auto;
-    font-size: clamp(16px, 1.15vw, 20px);
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
     line-height: 1.3;
     text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
 }
@@ -1736,6 +1771,7 @@ a:hover {
     border-radius: 999px;
     background: #fff;
     color: #171717;
+    font-family: Karla, sans-serif;
     font-size: 14px;
     font-weight: 600;
     letter-spacing: 0.04em;
@@ -1746,30 +1782,200 @@ a:hover {
     opacity: 0.88;
 }
 
-@media (max-width: 600px) {
-    .wear-moment-banner {
-        min-height: 560px;
-    }
 
-    .wear-moment-banner__marquee {
-        top: 40%;
-    }
 
-    .wear-moment-banner__content {
-        bottom: 7%;
-    }
-
-    .wear-moment-banner__content p {
-        max-width: 440px;
-    }
-
-    .wear-moment-banner__content a {
-        margin-top: 20px;
-    }
+.site-footer {
+    padding: 34px clamp(24px, 3.35vw, 60px) 20px;
+    background: #ece8de;
+    color: #202a32;
+    font-family: Arial, sans-serif;
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .wear-moment-banner__track {
-        animation: none;
-    }
+.site-footer__main {
+    display: grid;
+    min-height: 340px;
+    grid-template-columns: 1.1fr 0.8fr 0.8fr 1.65fr;
+    gap: clamp(28px, 3vw, 56px);
+}
+
+.site-footer h2 {
+    margin: 0 0 24px;
+    font-size: 16px;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.site-footer__brand p,
+.site-footer__newsletter > p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.35;
+}
+
+.site-footer__brand p {
+    font-family: "DM Sans", sans-serif;
+    max-width: 390px;
+}
+
+.site-footer__socials {
+    display: flex;
+    gap: 24px;
+    margin-top: 36px;
+}
+
+.site-footer a {
+    color: inherit;
+}
+
+.site-footer__socials a {
+    display: inline-flex;
+    width: 24px;
+    height: 24px;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.site-footer__social-icon {
+    display: block;
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.15;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.site-footer__links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+}
+
+.site-footer__links h2 {
+    font-size: 16px;
+    font-family: "Bricolage Grotesque", sans-serif;
+    margin-bottom: 0;
+}
+
+.site-footer__links a {
+    font-size: 16px;
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.2;
+}
+
+.site-footer__newsletter > p {
+    max-width: 520px;
+    margin-bottom: 22px;
+}
+
+.site-footer__newsletter .site-footer__form {
+    display: flex;
+    flex-direction: column;
+}
+
+.site-footer__newsletter input {
+    width: 100%;
+    min-height: 58px;
+    padding: 14px 0;
+    border: 0;
+    border-bottom: 1px solid #676767;
+    border-radius: 0;
+    outline-offset: 3px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 16px;
+    font-family: "DM Sans", sans-serif;
+}
+
+.site-footer__newsletter input::placeholder {
+    color: #55595b;
+    opacity: 1;
+}
+
+.site-footer__newsletter button {
+    min-height: 46px;
+    margin-top: 18px;
+    border: 1px solid #686868;
+    border-radius: 999px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+    font-size: 14px;
+}
+
+.site-footer__newsletter button:hover,
+.site-footer__selectors button:hover {
+    background: rgba(32, 42, 50, 0.06);
+}
+
+.site-footer__wordmark {
+    overflow: hidden;
+    width: 100%;
+    margin: 10px 0 64px;
+    color: #050505;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 0.84;
+    white-space: nowrap;
+}
+
+.site-footer__wordmark img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.site-footer__bottom,
+.site-footer__selectors,
+.site-footer__legal {
+    display: flex;
+    align-items: center;
+}
+
+.site-footer__bottom {
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.site-footer__selectors {
+    flex-shrink: 0;
+    gap: 12px;
+}
+
+.site-footer__selectors button {
+    display: inline-flex;
+    min-width: 118px;
+    min-height: 54px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0 18px;
+    border: 1px solid #d5d0c7;
+    border-radius: 999px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+    font-family:"DM Sans", sans-serif;
+    font-size: 12px;
+}
+
+.site-footer__selectors i {
+    font-size: 10px;
+}
+
+.site-footer__legal {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 12px 24px;
+    font-size: 14px;
+    font-family:"DM Sans", sans-serif;
 }

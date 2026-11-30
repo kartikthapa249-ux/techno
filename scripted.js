@@ -91,6 +91,7 @@ if (ringRow && ringRow.querySelector('.swiper-wrapper')) {
        wrapperClass: 'zoom-box',
         slideClass: 'zoom-image',
         slidesPerView: 1,
+        loop:true,
         grabCursor: true,
         zoom: true,
         navigation: {
