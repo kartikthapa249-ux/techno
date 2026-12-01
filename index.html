@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,15 +12,16 @@
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css">
 </head>
+
 <body>
-<header class="header">
+    <header class="header">
 
         <!-- Slider -->
         <div class="slider">
             <div class="slides-track" id="track">
 
                 <div class="slide">
-                    <img src="broadcast-hero-gradient.webp" alt="Banner 1">
+                    <img src="images/broadcast-hero-gradient.webp" alt="Banner 1">
                     <div class="hero-content">
                         <h1>EVERYDAY LUXURY</h1>
                         <p>Beautiful pieces to pass down for generations</p>
@@ -31,7 +33,7 @@
                 </div>
 
                 <div class="slide">
-                    <img src="Jewelry_32-noise-added.jpg" alt="Banner 2">
+                    <img src="images/Jewelry_32-noise-added.jpg" alt="Banner 2">
                     <div class="hero-content-right">
                         <h1>SLEEK. SCULPTED. STRIKING.</h1>
                         <p>A modern statement in form and finish, designed to stand apart</p>
@@ -42,11 +44,11 @@
                 </div>
 
             </div>
-                  <div class="swiper-pagination"></div>
+            <div class="swiper-pagination"></div>
         </div>
 
         <!-- Announcment bar -->
-         <div class="announcment-bar">
+        <div class="announcment-bar">
             <button class="left-btn"><i class="fa-solid fa-angle-left"></i></button>
             <div class="ann-window">
                 <div class="ann-track" id="ann-track">
@@ -54,10 +56,10 @@
                     <p>Spend $300 and a free gift is on us</p>
                 </div>
             </div>
-             <button class="right-btn" id="annNext" aria-label="Next">
-        <i class="fa-solid fa-angle-right"></i>
-    </button>
-         </div>
+            <button class="right-btn" id="annNext" aria-label="Next">
+                <i class="fa-solid fa-angle-right"></i>
+            </button>
+        </div>
         <!-- Top bar -->
         <div class="top-bar">
             <nav class="top-left">
@@ -75,6 +77,11 @@
 
         <!-- Main navbar -->
         <div class="main-navbar">
+            <button class="mobile-menu-button" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
             <nav class="nav-left">
                 <a href="#">Jewelry</a>
                 <a href="#" class="sale">Sale</a>
@@ -85,11 +92,66 @@
             <a href="#" class="logo">Broadcast</a>
 
             <div class="nav-right">
-                <a href="#" aria-label="Account"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"></circle><circle cx="12" cy="9" r="3"></circle><path d="M6.5 18c.9-2.7 2.8-4 5.5-4s4.6 1.3 5.5 4"></path></svg></a>
-                <a href="#" aria-label="Search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.25"></circle><path d="m16 16 5 5"></path></svg></a>
-                <a href="#" aria-label="Cart"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4.25 8h15.5l1 12h-17.5z"></path><path d="M9 8V6.5a3 3 0 0 1 6 0V8"></path></svg></a>
+                <a href="#" aria-label="Account">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9.5"></circle>
+                        <circle cx="12" cy="9" r="3"></circle>
+                        <path d="M6.5 18c.9-2.7 2.8-4 5.5-4s4.6 1.3 5.5 4"></path>
+                    </svg>
+                </a>
+                <a href="#" aria-label="Search">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <circle cx="10.5" cy="10.5" r="7.25"></circle>
+                        <path d="m16 16 5 5"></path>
+                    </svg>
+                </a>
+                <a href="#" aria-label="Cart">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="M4.25 8h15.5l1 12h-17.5z"></path>
+                        <path d="M9 8V6.5a3 3 0 0 1 6 0V8"></path>
+                    </svg>
+                </a>
             </div>
         </div>
+
+        <div class="mobile-menu-backdrop" aria-hidden="true"></div>
+        <aside class="mobile-menu" id="mobile-menu" aria-hidden="true">
+            <div class="mobile-menu__header">
+                <a href="#" class="mobile-menu__logo">Broadcast</a>
+                <button class="mobile-menu__close" type="button" aria-label="Close menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <nav class="mobile-menu__links" aria-label="Mobile navigation">
+                <a href="#" class="mobile-menu__sale">Sale</a>
+                <a href="#">Bestsellers</a>
+                <a href="#">Rings</a>
+            </nav>
+
+            <div class="mobile-menu__arrivals">
+                <p>Shop our new arrivals:</p>
+                <a href="#">
+                    <img src="images/ring2.webp" alt="Adelaide hoops in gold">
+                    <span>Adelaide Hoops in Gold</span>
+                </a>
+                <a href="#">
+                    <img src="images/necklace2.webp" alt="Femme pendant">
+                    <span>Femme Pendant</span>
+                </a>
+            </div>
+
+            <div class="mobile-menu__socials">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a>
+                <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i><span>TikTok</span></a>
+            </div>
+
+            <div class="mobile-menu__settings">
+                <button type="button">English <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+                <button type="button"><i class="fa-solid fa-money-bill-1" aria-hidden="true"></i> USD $</button>
+            </div>
+        </aside>
 
         <!-- Dots -->
         <!-- <div class="dots">
@@ -99,349 +161,371 @@
 
     </header>
 
-<section class="earings">
+    <section class="earings">
         <p>bestselling fine jewelry</p>
 
         <div class="earings-track">
-            <span>MODERN</span><img src="earringtest.avif" alt="Modern Earrings">
-            <span>HEIRLOOMS</span><img src="test6.avif" alt="Heirloom Earrings">
-            <span>ELEGANT TREASURES</span><img src="test_158934e4-75a2-42bc-bb67-610cf444cba4.avif" alt="Elegant Earrings">
+            <span>MODERN</span><img src="images/earringtest.avif" alt="Modern Earrings">
+            <span>HEIRLOOMS</span><img src="images/test6.avif" alt="Heirloom Earrings">
+            <span>ELEGANT TREASURES</span><img src="images/test_158934e4-75a2-42bc-bb67-610cf444cba4.avif" alt="Elegant Earrings">
         </div>
     </section>
 
-<section class="collection">
+    <section class="collection">
         <div class="img-content">
-          <div class="img-box">
-              <img src="photo1.webp" alt="">
-          </div>  
+            <div class="img-box">
+                <img src="images/photo1.webp" alt="">
+            </div>
             <h3>Made-To-Order Jewelery</h3>
             <p>Handmade pieces that are carefully crafted to ensure that you'll love for a lifetime.</p>
             <a href="#" class="class-link">SHOP NOW</a>
         </div>
         <div class="img-content">
-<div class="img-box">
-              <img src="photo2.webp" alt="">
-          </div>              <h3>Sculpted Light</h3>
+            <div class="img-box">
+                <img src="images/photo2.webp" alt="">
+            </div>
+            <h3>Sculpted Light</h3>
             <p>Gemstone forms carved by nature, refined for modern elegance.</p>
             <a href="#" class="class-link">SHOP GEMSTONES</a>
         </div>
         <div class="img-content">
-<div class="img-box">
-              <img src="photo3.webp" alt="">
-          </div>              <h3>The Essentials Collection</h3>
+            <div class="img-box">
+                <img src="images/photo3.webp" alt="">
+            </div>
+            <h3>The Essentials Collection</h3>
             <p>Our signature pieces designed to be worn everyday with subtle details in contemporary shapes.</p>
             <a href="#" class="class-link">SHOP CLASSICS</a>
         </div>
     </section>
 
-<section class="split">
+    <section class="split">
         <div class="split-img parallax-box">
-            <img src="static1.webp" alt="static1">
+            <img src="images/static1.webp" alt="static1">
         </div>
         <div class="split-content">
             <span class="split-label">TRENDS &amp; TRADITION</span>
-        <h2>FOR EVERYDAY WEAR</h2>
-        <p>From dainty classics that are perfect for daily adornment to chic, to trendsetting pieces designed to complement any occasion – our selection blends exquisite craftsmanship with modern sensibility.</p>
-<img src="static2.jpg" alt="">
-<a href="#"> SHOP ALL PRODUCTS</a>
+            <h2>FOR EVERYDAY WEAR</h2>
+            <p>From dainty classics that are perfect for daily adornment to chic, to trendsetting pieces designed to complement any occasion – our selection blends exquisite craftsmanship with modern sensibility.</p>
+            <img src="images/static2.jpg" alt="">
+            <a href="#"> SHOP ALL PRODUCTS</a>
         </div>
     </section>
 
-<div class="ticker">
-    <div class="ticker-track">
+    <div class="ticker">
+        <div class="ticker-track">
 
-        <span>Sustainable Heirlooms</span><i class="dot"></i>
-        <span>Timeless pieces to treasure forever</span><i class="dot"></i>
-        <span>Ethical sourcing and manufacturing</span><i class="dot"></i>
+            <span>Sustainable Heirlooms</span><i class="dot"></i>
+            <span>Timeless pieces to treasure forever</span><i class="dot"></i>
+            <span>Ethical sourcing and manufacturing</span><i class="dot"></i>
 
-        <span>Sustainable Heirlooms</span><i class="dot"></i>
-        <span>Timeless pieces to treasure forever</span><i class="dot"></i>
-        <span>Ethical sourcing and manufacturing</span><i class="dot"></i>
+            <span>Sustainable Heirlooms</span><i class="dot"></i>
+            <span>Timeless pieces to treasure forever</span><i class="dot"></i>
+            <span>Ethical sourcing and manufacturing</span><i class="dot"></i>
+            <span>Sustainable Heirlooms</span><i class="dot"></i>
+            <span>Timeless pieces to treasure forever</span><i class="dot"></i>
+            <span>Ethical sourcing and manufacturing</span><i class="dot"></i>
 
-    </div>
-</div>
+            <span>Sustainable Heirlooms</span><i class="dot"></i>
+            <span>Timeless pieces to treasure forever</span><i class="dot"></i>
+            <span>Ethical sourcing and manufacturing</span><i class="dot"></i>
 
-<section class="ring">
-
-    <div class="ring-head">
-        <div class="ring2">
-            <h3>Exceptional Pieces</h3>
-            <p>Soon-to-be staples in your rotation</p>
-        </div>
-        <div class="ring-tabs" role="group" aria-label="Product categories">
-            <button type="button" data-product-target="rings" aria-pressed="true">RINGS</button>
-            <button type="button" data-product-target="necklaces" aria-pressed="false">NECKLACES</button>
         </div>
     </div>
 
-    <div class="ring-row" data-product-view="rings">
+    <section class="ring">
 
-        <div class="promo">
-            <div class="ring-box">
-                <img src="ring1.webp" alt="Gold studs and hoops">
+        <div class="ring-head">
+            <div class="ring2">
+                <h3>Exceptional Pieces</h3>
+                <p>Soon-to-be staples in your rotation</p>
             </div>
-            <div class="promo-text">
-                <p>14k solid gold studs, hoops and pearls</p>
-                <a href="#">VIEW PRODUCTS</a>
+            <div class="ring-tabs" role="group" aria-label="Product categories">
+                <button type="button" data-product-target="rings" aria-pressed="true">RINGS</button>
+                <button type="button" data-product-target="necklaces" aria-pressed="false">NECKLACES</button>
             </div>
         </div>
 
-        
-        <div class="product">
-            <div class="swap-box">
-                <img src="ring2.webp" alt="Ilona signet ring">
-                <img src="ring2.1.webp" alt="">
-                <a href="#" class="add-cart">ADD TO CART</a>
+        <div class="ring-row" data-product-view="rings">
+
+            <div class="promo">
+                <div class="ring-box">
+                    <img src="images/ring1.webp" alt="Gold studs and hoops">
+                </div>
+                <div class="promo-text">
+                    <p>14k solid gold studs, hoops and pearls</p>
+                    <a href="#">VIEW PRODUCTS</a>
+                </div>
             </div>
-            <div class="info">
-                <p class="name">Ilona Signet Ring in Sterling Silver</p>
-                <p class="price">$140.00</p>
-                <div class="swatches">
-                    <span class="gold"></span>
-                    <span class="silver"></span>
+
+
+            <div class="product">
+                <div class="swap-box">
+                    <img src="images/ring2.webp" alt="Ilona signet ring">
+                    <img src="images/ring2.1.webp" alt="">
+                    <a href="#" class="add-cart">ADD TO CART</a>
+                </div>
+                <div class="info">
+                    <p class="name">Ilona Signet Ring in Sterling Silver</p>
+                    <p class="price">$140.00</p>
+                    <div class="swatches">
+                        <span class="gold"></span>
+                        <span class="silver"></span>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="product">
+                <div class="swap-box">
+                    <img src="images/ring3.webp" alt="Signet ring">
+                    <img src="images/ring3.1.webp" alt="">
+                    <a href="#" class="add-cart">ADD TO CART</a>
+                </div>
+                <div class="info">
+                    <p class="name">Ring name yahan likho</p>
+                    <p class="price">$160.00</p>
+                    <div class="swatches">
+                        <span class="gold"></span>
+                        <span class="silver"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="swap-box">
+                    <img src="images/ring4.webp" alt="Ilona signet ring">
+                    <img src="images/ring4.1.webp" alt="">
+                    <a href="#" class="add-cart">ADD TO CART</a>
+                </div>
+                <div class="info">
+                    <p class="name">Ilona Signet Ring in Sterling Silver</p>
+                    <p class="price">$140.00</p>
+                    <div class="swatches">
+                        <span class="gold"></span>
+                        <span class="silver"></span>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="product">
+                <div class="swap-box">
+                    <img src="images/ring5.webp" alt="Signet ring">
+                    <img src="images/ring5.1.webp" alt="">
+                    <a href="#" class="add-cart">ADD TO CART</a>
+                </div>
+                <div class="info">
+                    <p class="name">Ring name yahan likho</p>
+                    <p class="price">$160.00</p>
+                    <div class="swatches">
+                        <span class="gold"></span>
+                        <span class="silver"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="swap-box">
+                    <img src="images/ring6.webp" alt="Ilona signet ring">
+                    <img src="images/ring6.1.webp" alt="">
+                    <a href="#" class="add-cart">ADD TO CART</a>
+                </div>
+                <div class="info">
+                    <p class="name">Ilona Signet Ring in Sterling Silver</p>
+                    <p class="price">$140.00</p>
+                    <div class="swatches">
+                        <span class="gold"></span>
+                        <span class="silver"></span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="ring-row necklace-row" data-product-view="necklaces" hidden>
+            <div class="promo">
+                <div class="ring-box">
+                    <img src="images/chinki.webp" alt="Green gemstone and pearl necklace">
+                </div>
+                <div class="promo-text">
+                    <p>14k solid gold essentials, sterling silver statement pieces and more.</p>
+                    <a href="#">SHOP ALL</a>
+                </div>
+            </div>
+            <div class="product">
+                <div class="swap-box">
+                    <img src="images/chinki1.webp" alt="">
+                    <img src="images/chinki1.1.webp" alt="Gold necklace with a rectangular pendant">
+                </div>
+                <div class="info">
+                    <p class="name">Sonder Necklace in Gold</p>
+                    <p class="price">$140.00</p>
+                    <div class="swatches">
+                        <span class="gold selected"></span>
+                        <span class="silver"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="swap-box">
+                    <img src="images/chinki3.webp" alt="">
+                    <img src="images/chinki3.1.webp" alt="Gold necklace with a round pendant">
+                </div>
+                <div class="info">
+                    <p class="name">Womankind Necklace in Gold</p>
+                    <p class="price">$140.00</p>
+                    <div class="swatches">
+                        <span class="gold selected"></span>
+                        <span class="silver"></span>
+                    </div>
+
+                </div>
+            </div>
+            <div class="product">
+                <div class="swap-box">
+                    <img src="images/chinki4.webp" alt="">
+                    <img src="images/chinki4.1.webp" alt="Gold beaded necklace worn with a white shirt">
+                </div>
+                <div class="info">
+                    <p class="name">Beaded Necklace in Gold</p>
+                    <p class="price">$140.00</p>
+                    <div class="swatches">
+                        <span class="gold selected"></span>
+                        <span class="silver"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="product">
+                <div class="swap-box">
+                    <img src="images/chinki5.webp" alt="">
+                    <img src="images/chinki5.1.webp" alt="Layered gold necklace with a pearl pendant">
+                </div>
+                <div class="info">
+                    <p class="name">Pearl Necklace in Gold</p>
+                    <p class="price">$140.00</p>
+                    <div class="swatches">
+                        <span class="gold selected"></span>
+                        <span class="silver"></span>
+                    </div>
                 </div>
             </div>
         </div>
+    </section>
 
-        
-        <div class="product">
-            <div class="swap-box">
-                <img src="ring3.webp" alt="Signet ring">
-                <img src="ring3.1.webp" alt="">
-                <a href="#" class="add-cart">ADD TO CART</a>
-            </div>
-            <div class="info">
-                <p class="name">Ring name yahan likho</p>
-                <p class="price">$160.00</p>
-                <div class="swatches">
-                    <span class="gold"></span>
-                    <span class="silver"></span>
+    <section class="video-section">
+        <video autoplay muted loop playsinline>
+            <source src="images/672255907cfe4bce8ea872676f2f8a15.HD-1080p-7.2Mbps-50321800.mp4" type="video/mp4">
+        </video>
+        <div class="video-text">
+            <h2>Behind the Brilliance</h2>
+            <p>Watch how our jewelry comes to life, from ethical sourcing to enduring design.</p>
+            <a href="#">learn more</a>
+        </div>
+    </section>
+
+    <section class="press-section">
+        <p class="press-label">as seen in</p>
+        <div class="swiper press-copy-swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <p>Timeless design, made to be treasured.</p>
+                </div>
+                <div class="swiper-slide">
+                    <p>Modern elegance in every detail.</p>
+                </div>
+                <div class="swiper-slide">
+                    <p>Everyday luxury with lasting beauty.</p>
+                </div>
+                <div class="swiper-slide">
+                    <p>Crafted for a life of refined style.</p>
+                </div>
+                <div class="swiper-slide">
+                    <p>Exceptional pieces, thoughtfully made.</p>
+                </div>
+                <div class="swiper-slide">
+                    <p>Fine jewelry to treasure for generations.</p>
                 </div>
             </div>
         </div>
- <div class="product">
-            <div class="swap-box">
-                <img src="ring4.webp" alt="Ilona signet ring">
-                <img src="ring4.1.webp" alt="">
-                <a href="#" class="add-cart">ADD TO CART</a>
+        <div thumbsSlider class="swiper press-thumbs">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="images/logo1.png" alt="Luxury Living magazine"></div>
+                <div class="swiper-slide"><img src="images/logo2.avif" alt="Luxury Jewelry magazine"></div>
+                <div class="swiper-slide"><img src="images/logo3.png" alt="Prestige magazine"></div>
+                <div class="swiper-slide"><img src="images/logo4.png" alt="Elite Style magazine"></div>
+                <div class="swiper-slide"><img src="images/logo5.png" alt="Modern Luxury magazine"></div>
+                <div class="swiper-slide"><img src="images/logo6.png" alt="The Journal magazine"></div>
             </div>
-            <div class="info">
-                <p class="name">Ilona Signet Ring in Sterling Silver</p>
-                <p class="price">$140.00</p>
-                <div class="swatches">
-                    <span class="gold"></span>
-                    <span class="silver"></span>
+        </div>
+    </section>
+
+    <section class="necklace">
+        <div class="necklace-track">
+            <div class="necklace-img">
+                <img src="images/necklace1.webp" alt="Gold necklace with geometric details">
+                <div class="necklace-overlay">
+                    <h2>Geometry of Light</h2>
+                    <p>Brilliantly cut and artfully arranged to capture light with effortless elegance.</p>
+                    <a href="#">Shop now</a>
+                </div>
+            </div>
+            <div class="necklace-img">
+                <img src="images/necklace2.webp" alt="Recycled gold necklace">
+                <div class="necklace-overlay">
+                    <h2>Modern and Timeless</h2>
+                    <p>Accessorize with 14k recycled gold all day, everyday.</p>
+                    <a href="#">Shop now</a>
                 </div>
             </div>
         </div>
+    </section>
 
-        
-        <div class="product">
-            <div class="swap-box">
-                <img src="ring5.webp" alt="Signet ring">
-                <img src="ring5.1.webp" alt="">
-                <a href="#" class="add-cart">ADD TO CART</a>
+    <section class="multi-section">
+
+        <div class="mukti-img"><img src="images/necklace27.jpg" alt="Necklaces">
+            <div class="multi-card">
+                <img src="images/necklace27.jpg" alt="Necklaces">
+                <p class="text-slid">Necklaces <span class="neck">27</span></p>
             </div>
-            <div class="info">
-                <p class="name">Ring name yahan likho</p>
-                <p class="price">$160.00</p>
-                <div class="swatches">
-                    <span class="gold"></span>
-                    <span class="silver"></span>
-                </div>
+
+            <div class="multi-card">
+                <img src="images/ring14.webp" alt="Rings">
+                <p class="text-slid">Rings <span class="neck">14</span></p>
             </div>
-        </div> <div class="product">
-            <div class="swap-box">
-                <img src="ring6.webp" alt="Ilona signet ring">
-                <img src="ring6.1.webp" alt="">
-                <a href="#" class="add-cart">ADD TO CART</a>
+
+            <div class="multi-card">
+                <img src="images/bestseller.webp" alt="Bestsellers">
+                <p class="text-slid">Bestsellers <span class="neck">109</span></p>
             </div>
-            <div class="info">
-                <p class="name">Ilona Signet Ring in Sterling Silver</p>
-                <p class="price">$140.00</p>
-                <div class="swatches">
-                    <span class="gold"></span>
-                    <span class="silver"></span>
-                </div>
+
+            <div class="multi-card">
+                <img src="images/earring109.webp" alt="Earrings">
+                <p class="text-slid">Earrings <span class="neck">47</span></p>
+            </div>
+
+            <div class="multi-card">
+                <img src="images/bracelete.webp" alt="Bracelets">
+                <p class="text-slid">Bracelets <span class="neck">6</span></p>
             </div>
         </div>
-       
-    </div>
 
-    <div class="ring-row necklace-row" data-product-view="necklaces" hidden>
-        <div class="promo">
-            <div class="ring-box">
-                <img src="chinki.webp" alt="Green gemstone and pearl necklace">
-            </div>
-            <div class="promo-text">
-                <p>14k solid gold essentials, sterling silver statement pieces and more.</p>
-                <a href="#">SHOP ALL</a>
-            </div>
-        </div>
-        <div class="product">
-            <div class="swap-box">
-                <img src="chinki1.webp" alt="">
-                <img src="chinki1.1.webp" alt="Gold necklace with a rectangular pendant">
-            </div>
-            <div class="info">
-                <p class="name">Sonder Necklace in Gold</p>
-                <p class="price">$140.00</p>
-                <div class="swatches">
-                    <span class="gold selected"></span>
-                    <span class="silver"></span>
-                </div>
-            </div>
-        </div>
-        <div class="product">
-            <div class="swap-box">
-                <img src="chinki3.webp" alt="">
-                <img src="chinki3.1.webp" alt="Gold necklace with a round pendant">
-            </div>
-            <div class="info">
-                <p class="name">Womankind Necklace in Gold</p>
-                <p class="price">$140.00</p>
-                <div class="swatches">
-                    <span class="gold selected"></span>
-                    <span class="silver"></span>
-                </div>
+    </section>
 
-            </div>
-        </div>
-        <div class="product">
-            <div class="swap-box">
-                <img src="chinki4.webp" alt="">
-                <img src="chinki4.1.webp" alt="Gold beaded necklace worn with a white shirt">
-            </div>
-            <div class="info">
-                <p class="name">Beaded Necklace in Gold</p>
-                <p class="price">$140.00</p>
-                <div class="swatches">
-                    <span class="gold selected"></span>
-                    <span class="silver"></span>
-                </div>
-            </div>
-        </div>
-        <div class="product">
-            <div class="swap-box">
-                <img src="chinki5.webp" alt="">
-                <img src="chinki5.1.webp" alt="Layered gold necklace with a pearl pendant">
-            </div>
-            <div class="info">
-                <p class="name">Pearl Necklace in Gold</p>
-                <p class="price">$140.00</p>
-                <div class="swatches">
-                    <span class="gold selected"></span>
-                    <span class="silver"></span>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="video-section">
-    <video autoplay muted loop playsinline>
-        <source src="672255907cfe4bce8ea872676f2f8a15.HD-1080p-7.2Mbps-50321800.mp4" type="video/mp4">
-    </video>
-    <div class="video-text">
-        <h2>Behind the Brilliance</h2>
-        <p>Watch how our jewelry comes to life, from ethical sourcing to enduring design.</p>
-        <a href="#">learn more</a>
-    </div>
-</section>
-
-<section class="press-section">
-    <p class="press-label">as seen in</p>
-    <div class="swiper press-copy-swiper">
-        <div class="swiper-wrapper">
-            <div class="swiper-slide"><p>Timeless design, made to be treasured.</p></div>
-            <div class="swiper-slide"><p>Modern elegance in every detail.</p></div>
-            <div class="swiper-slide"><p>Everyday luxury with lasting beauty.</p></div>
-            <div class="swiper-slide"><p>Crafted for a life of refined style.</p></div>
-            <div class="swiper-slide"><p>Exceptional pieces, thoughtfully made.</p></div>
-            <div class="swiper-slide"><p>Fine jewelry to treasure for generations.</p></div>
-        </div>
-    </div>
-    <div thumbsSlider class="swiper press-thumbs">
-        <div class="swiper-wrapper">
-            <div class="swiper-slide"><img src="logo1.png" alt="Luxury Living magazine"></div>
-            <div class="swiper-slide"><img src="logo2.avif" alt="Luxury Jewelry magazine"></div>
-            <div class="swiper-slide"><img src="logo3.png" alt="Prestige magazine"></div>
-            <div class="swiper-slide"><img src="logo4.png" alt="Elite Style magazine"></div>
-            <div class="swiper-slide"><img src="logo5.png" alt="Modern Luxury magazine"></div>
-            <div class="swiper-slide"><img src="logo6.png" alt="The Journal magazine"></div>
-        </div>
-    </div>
-</section>
-
-<section class="necklace">
-    <div class="necklace-track">
-        <div class="necklace-img">
-            <img src="necklace1.webp" alt="Gold necklace with geometric details">
-            <div class="necklace-overlay">
-                <h2>Geometry of Light</h2>
-                <p>Brilliantly cut and artfully arranged to capture light with effortless elegance.</p>
-                <a href="#">Shop now</a>
-            </div>
-        </div>
-        <div class="necklace-img">
-            <img src="necklace2.webp" alt="Recycled gold necklace">
-            <div class="necklace-overlay">
-                <h2>Modern and Timeless</h2>
-                <p>Accessorize with 14k recycled gold all day, everyday.</p>
-                <a href="#">Shop now</a>
-            </div>
-        </div>
-    </div> 
-</section>
-
-<section class="multi-section">
-    
-    <div class="mukti-img"><img src="necklace27.jpg" alt="Necklaces">
-        <div class="multi-card">
-            <img src="necklace27.jpg" alt="Necklaces">
-            <p class="text-slid">Necklaces <span class="neck">27</span></p>
-        </div>
-        
-    <div class="multi-card">
-        <img src="ring14.webp" alt="Rings">
-        <p class="text-slid">Rings <span class="neck">14</span></p>
-    </div>
-
-    <div class="multi-card">
-        <img src="bestseller.webp" alt="Bestsellers">
-        <p class="text-slid">Bestsellers <span class="neck">109</span></p>
-    </div>
-
-    <div class="multi-card">
-        <img src="earring109.webp" alt="Earrings">
-        <p class="text-slid">Earrings <span class="neck">47</span></p>
-    </div>
-
-    <div class="multi-card">
-        <img src="bracelete.webp" alt="Bracelets">
-        <p class="text-slid">Bracelets <span class="neck">6</span></p>
-    </div>
-</div>
-
-</section>
-
-<!-- <section class="multi-section">
+    <!-- <section class="multi-section">
     <div class="multi-collage">
         <div class="multi-wrapper">
            <div class="multi-card">
-        <img src="necklace27.jpg" alt="Necklaces">
+        <img src="images/necklace27.jpg" alt="Necklaces">
     </div>
     <div class="multi-card">
-        <img src="ring14.webp" alt="Rings">
+        <img src="images/ring14.webp" alt="Rings">
     </div>
     <div class="multi-card">
-        <img src="bestseller.webp" alt="Bestsellers">
+        <img src="images/bestseller.webp" alt="Bestsellers">
     </div>
     <div class="multi-card">
-        <img src="earring109.webp" alt="Earrings">
+        <img src="images/earring109.webp" alt="Earrings">
     </div>
     <div class="multi-card">
-        <img src="bracelete.webp" alt="Bracelets">
+        <img src="images/bracelete.webp" alt="Bracelets">
     </div>
 </div>
         </div>
@@ -457,278 +541,301 @@
     </div>
 </section> -->
 
-<div class="ticker1">
-    <div class="ticker-track1">
+    <div class="ticker1">
+        <div class="ticker-track1">
 
-        <span>Express yourself in your own way</span><i class="dot"></i>
-        <span>Express yourself in your own way</span><i class="dot"></i>
-        <span>Express yourself in your own way</span><i class="dot"></i>
+            <span>Express yourself in your own way</span><i class="dot"></i>
+            <span>Express yourself in your own way</span><i class="dot"></i>
+            <span>Express yourself in your own way</span><i class="dot"></i>
 
-        <span>Express yourself in your own way</span><i class="dot"></i>
-        <span>Express yourself in your own way</span><i class="dot"></i>
-        <span>Express yourself in your own way</span><i class="dot"></i>
+            <span>Express yourself in your own way</span><i class="dot"></i>
+            <span>Express yourself in your own way</span><i class="dot"></i>
+            <span>Express yourself in your own way</span><i class="dot"></i>
 
-    </div>
-</div>
-
-<section class="kali">
-
-    <div class="kali-row">
-
-        <div class="kali-promo">
-            <div class="kali-box">
-                <img src="kali.webp" alt="Model wearing gold jewelry">
-            </div>
         </div>
+    </div>
 
-        <div class="kali-shop">
-            <h2>SHOP THE LOOK</h2>
-            <div class="kali-products">
-                <div class="kali-product">
-                    <div class="kali-swap-box">
-                        <img src="kali1.webp" alt="Ilona signet ring in gold">
-                        <img src="kali1.1.webp" alt="Ilona signet ring in gold, alternate view">
-                        <div class="kali-badges">
-                            <span class="preorder">Pre-order</span>
-                            <span>New</span>
+    <section class="kali">
+
+        <div class="kali-row">
+
+            <div class="kali-promo">
+                <div class="kali-box">
+                    <img src="images/kali.webp" alt="Model wearing gold jewelry">
+                </div>
+            </div>
+
+            <div class="kali-shop">
+                <h2>SHOP THE LOOK</h2>
+                <div class="kali-products">
+                    <div class="kali-product">
+                        <div class="kali-swap-box">
+                            <img src="images/kali1.webp" alt="Ilona signet ring in gold">
+                            <img src="images/kali1.1.webp" alt="Ilona signet ring in gold, alternate view">
+                            <div class="kali-badges">
+                                <span class="preorder">Pre-order</span>
+                                <span>New</span>
+                            </div>
+                            <a href="#" class="add-cart">ADD TO CART</a>
                         </div>
-                        <a href="#" class="add-cart">ADD TO CART</a>
+                        <div class="kali-info">
+                            <p class="name">Ilona Signet Ring in Gold</p>
+                            <p class="price">$140.00</p>
+                            <div class="swatches">
+                                <span class="gold"></span>
+                                <span class="silver"></span>
+                            </div>
+                        </div>
                     </div>
-                    <div class="kali-info">
-                        <p class="name">Ilona Signet Ring in Gold</p>
-                        <p class="price">$140.00</p>
-                        <div class="swatches">
-                            <span class="gold"></span>
-                            <span class="silver"></span>
+                    <div class="kali-product">
+                        <div class="kali-swap-box">
+                            <img src="images/kali2.webp" alt="Arp gold hoops">
+                            <img src="images/kali2.1.webp" alt="Arp gold hoops, alternate view">
+                            <div class="kali-badges">
+                                <span>Best Seller</span>
+                            </div>
+                            <a href="#" class="add-cart">ADD TO CART</a>
+                        </div>
+                        <div class="kali-info">
+                            <p class="name">Arp Hoops in Gold</p>
+                            <p class="price">$110.00</p>
+                            <div class="swatches">
+                                <span class="gold"></span>
+                                <span class="silver"></span>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="kali-product">
-                    <div class="kali-swap-box">
-                        <img src="kali2.webp" alt="Arp gold hoops">
-                        <img src="kali2.1.webp" alt="Arp gold hoops, alternate view">
-                        <div class="kali-badges">
-                            <span>Best Seller</span>
-                        </div>
-                        <a href="#" class="add-cart">ADD TO CART</a>
-                    </div>
-                    <div class="kali-info">
-                        <p class="name">Arp Hoops in Gold</p>
-                        <p class="price">$110.00</p>
-                        <div class="swatches">
-                            <span class="gold"></span>
-                            <span class="silver"></span>
-                        </div>
-                    </div>
-                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<section class="story-section">
-    <div class="story-image story-image--necklace">
-        <img src="jesus1.webp" alt="Colorful beaded necklace">
-    </div>
-    <div class="story-image story-image--portrait">
-        <img src="jesus2.jpg" alt="Woman wearing silver jewelry">
-    </div>
-    <div class="story-image story-image--hands">
-        <img src="jesus3.webp" alt="Gold necklace and rings">
-    </div>
-    <div class="story-image story-image--model">
-        <img src="jesus4.webp" alt="Woman wearing a beaded necklace">
-    </div>
-    <div class="story-copy">
-        <h1>Jewelry that becomes part<br>of your everyday story</h1>
-        <div class="story-actions">
-            <a class="story-button--products" href="#">View Products</a>
-            <a class="story-button--read" href="#">Read More</a>
+    <section class="story-section">
+        <div class="story-image story-image--necklace">
+            <img src="images/jesus1.webp" alt="Colorful beaded necklace">
         </div>
-    </div>
-     <p class="story-description">Refined, wearable designs made to feel natural on your skin. Pieces you don’t save for special occasions—because they already feel like one.</p>
-</section>
+        <div class="story-image story-image--portrait">
+            <img src="images/jesus2.jpg" alt="Woman wearing silver jewelry">
+        </div>
+        <div class="story-image story-image--hands">
+            <img src="images/jesus3.webp" alt="Gold necklace and rings">
+        </div>
+        <div class="story-image story-image--model">
+            <img src="images/jesus4.webp" alt="Woman wearing a beaded necklace">
+        </div>
+        <div class="story-copy">
+            <h1>Jewelry that becomes part<br>of your everyday story</h1>
+            <div class="story-actions">
+                <a class="story-button--products" href="#">View Products</a>
+                <a class="story-button--read" href="#">Read More</a>
+            </div>
+        </div>
+        <p class="story-description">Refined, wearable designs made to feel natural on your skin. Pieces you don’t save for special occasions—because they already feel like one.</p>
+    </section>
 
-<section class="zoom">
-    <div class="zoom-products-panel">
-        <h2 class="zoom-promo">SCULPTED IN STONE</h2>
-        <div class="zoom-viewport">
-            <div class="zoom-track swiper">
-                <div class="zoom-box">
-                    <article class="zoom-image">
-                        <span class="zoom-photo swiper-zoom-container">
-                            <img src="zoom1.webp" alt="Sacred Stone gemstone necklace">
-                            <img src="zoom1.1.webp" alt="Sacred Stone necklace, alternate view">
+    <section class="zoom">
+        <div class="zoom-products-panel">
+            <h2 class="zoom-promo">SCULPTED IN STONE</h2>
+            <div class="zoom-viewport">
+                <div class="zoom-track swiper">
+                    <div class="zoom-box">
+                        <article class="zoom-image">
+                            <span class="zoom-photo swiper-zoom-container">
+                            <img src="images/zoom1.webp" alt="Sacred Stone gemstone necklace">
+                            <img src="images/zoom1.1.webp" alt="Sacred Stone necklace, alternate view">
                         </span>
-                        <span class="zoom-info">
+                            <span class="zoom-info">
                             <span class="zoom-name">Sacred Stone</span>
                             <span class="zoom-price">$220.00</span>
+                            </span>
+                        </article>
+                        <article class="zoom-image">
+                            <span class="zoom-photo swiper-zoom-container">
+                            <img src="images/zoom2.webp" alt="Gemstone necklace">
+                            <img src="images/zoom2.1.webp" alt="Gemstone necklace, alternate view">
                         </span>
-                    </article>
-                    <article class="zoom-image">
-                        <span class="zoom-photo swiper-zoom-container">
-                            <img src="zoom2.webp" alt="Gemstone necklace">
-                            <img src="zoom2.1.webp" alt="Gemstone necklace, alternate view">
-                        </span>
-                        <span class="zoom-info">
+                            <span class="zoom-info">
                             <span class="zoom-name">Gemstone Necklace</span>
+                            </span>
+                        </article>
+                        <article class="zoom-image">
+                            <span class="zoom-photo swiper-zoom-container">
+                            <img src="images/zoom3.webp" alt="Beaded gemstone necklace">
+                            <img src="images/zoom3.1.jpg" alt="Beaded gemstone necklace, alternate view">
                         </span>
-                    </article>
-                    <article class="zoom-image">
-                        <span class="zoom-photo swiper-zoom-container">
-                            <img src="zoom3.webp" alt="Beaded gemstone necklace">
-                            <img src="zoom3.1.jpg" alt="Beaded gemstone necklace, alternate view">
-                        </span>
-                        <span class="zoom-info">
+                            <span class="zoom-info">
                             <span class="zoom-name">Beaded Gemstone Necklace</span>
+                            </span>
+                        </article>
+                        <article class="zoom-image">
+                            <span class="zoom-photo swiper-zoom-container">
+                            <img src="images/zoom4.webp" alt="Gold and stone necklace">
+                            <img src="images/zoom4.1.jpg" alt="Gold and stone necklace, alternate view">
                         </span>
-                    </article>
-                    <article class="zoom-image">
-                        <span class="zoom-photo swiper-zoom-container">
-                            <img src="zoom4.webp" alt="Gold and stone necklace">
-                            <img src="zoom4.1.jpg" alt="Gold and stone necklace, alternate view">
-                        </span>
-                        <span class="zoom-info">
+                            <span class="zoom-info">
                             <span class="zoom-name">Gold Stone Necklace</span>
-                        </span>
-                    </article>
+                            </span>
+                        </article>
+                    </div>
+                </div>
+                <!-- <div class="zoom-pagination swiper-pagination"></div> -->
+            </div>
+            <button class="zoom-control zoom-prev swiper-button-prev" type="button" aria-label="Previous product">
+                <!-- <i class="fa-solid fa-angle-left" aria-hidden="true"></i> -->
+            </button>
+            <button class="zoom-control zoom-next swiper-button-next" type="button" aria-label="Next product">
+                <!-- <i class="fa-solid fa-angle-right" aria-hidden="true"></i> -->
+            </button>
+        </div>
+        <div class="zoom-hero">
+            <img src="images/zoom.webp" alt="Model wearing a colorful gemstone necklace">
+            <div class="zoom-hero-copy">
+                <h2>THE ART OF ADORNMENT</h2>
+                <p>A curated collection of gemstone necklaces, where refined design meets effortless luxury.</p>
+                <a href="#">SHOP THE COLLECTION</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="social-proof" aria-labelledby="social-proof-title">
+        <div class="social-proof__inner">
+            <header class="social-proof__heading">
+                <p>FOLLOW US</p>
+                <h2 id="social-proof-title">@BROADCASTJEWELRY</h2>
+            </header>
+
+            <div class="social-proof__gallery" aria-label="Social media photo gallery">
+                <div class="social-proof__image">
+                    <img src="images/final1.webp" alt="">
+                </div>
+                <div class="social-proof__image">
+                    <img src="images/final2.jpg" alt="">
+                </div>
+                <div class="social-proof__image">
+                    <img src="images/final3.webp" alt="">
+                </div>
+                <div class="social-proof__image"><img src="images/final4.webp" alt=""></div>
+            </div>
+
+            <div class="social-proof__values">
+                <div class="social-proof__value">
+                    <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-flare" viewBox="0 0 24 24">
+                        <path d="M11.456 2.665a.6.6 0 0 1 1.088 0l2.864 6.137a.6.6 0 0 0 .29.29l6.137 2.864a.6.6 0 0 1 0 1.088l-6.137 2.864a.6.6 0 0 0-.29.29l-2.864 6.137a.6.6 0 0 1-1.088 0l-2.864-6.137a.6.6 0 0 0-.29-.29l-6.137-2.864a.6.6 0 0 1 0-1.088l6.137-2.864a.6.6 0 0 0 .29-.29l2.864-6.137z"
+                        stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <h3>ETHICAL SOURCING</h3>
+                    <p>Fully traceable supply chain</p>
+                </div>
+                <div class="social-proof__value">
+                    <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-donation" viewBox="0 0 24 24">
+                        <path d="M16 6.28a2.28 2.28 0 0 1-.662 1.606c-.976.984-1.923 2.01-2.936 2.958a.597.597 0 0 1-.822-.017l-2.918-2.94a2.281 2.281 0 0 1 0-3.214 2.277 2.277 0 0 1 3.232 0L12 4.78l.106-.107A2.276 2.276 0 0 1 16 6.28z" stroke="#000" stroke-linejoin="round"></path>
+                        <path d="m18 20 3.824-3.824a.6.6 0 0 0 .176-.424V10.5A1.5 1.5 0 0 0 20.5 9v0a1.5 1.5 0 0 0-1.5 1.5V15" stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="m18 16 .858-.858a.484.484 0 0 0 .142-.343v0a.485.485 0 0 0-.268-.433l-.443-.221a2 2 0 0 0-2.308.374l-.895.895a2 2 0 0 0-.586 1.414V20M6 20l-3.824-3.824A.6.6 0 0 1 2 15.752V10.5A1.5 1.5 0 0 1 3.5 9v0A1.5 1.5 0 0 1 5 10.5V15"
+                        stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="m6 16-.858-.858A.485.485 0 0 1 5 14.799v0c0-.183.104-.35.268-.433l.443-.221a2 2 0 0 1 2.308.374l.895.895a2 2 0 0 1 .586 1.414V20" stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <h3>GIVING BACK</h3>
+                    <p>1% to orgs and communities</p>
+                </div>
+                <div class="social-proof__value">
+                    <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-chat" viewBox="0 0 24 24">
+                        <path d="M7.5 22a5.5 5.5 0 1 0-4.764-2.75l-.461 2.475 2.475-.46A5.474 5.474 0 0 0 7.5 22z" stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M15.282 17.898A7.946 7.946 0 0 0 18 16.93l3.6.67-.67-3.6A8 8 0 1 0 6.083 8.849" stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <h3>ON DEMAND STYLISTS</h3>
+                    <p>Available everyday</p>
                 </div>
             </div>
-            <!-- <div class="zoom-pagination swiper-pagination"></div> -->
         </div>
-        <button class="zoom-control zoom-prev swiper-button-prev" type="button" aria-label="Previous product">
-            <!-- <i class="fa-solid fa-angle-left" aria-hidden="true"></i> -->
-        </button>
-        <button class="zoom-control zoom-next swiper-button-next" type="button" aria-label="Next product">
-            <!-- <i class="fa-solid fa-angle-right" aria-hidden="true"></i> -->
-        </button>
-    </div>
-    <div class="zoom-hero">
-        <img src="zoom.webp" alt="Model wearing a colorful gemstone necklace">
-        <div class="zoom-hero-copy">
-            <h2>THE ART OF ADORNMENT</h2>
-            <p>A curated collection of gemstone necklaces, where refined design meets effortless luxury.</p>
+    </section>
+
+    <section class="wear-moment-banner" aria-labelledby="wear-moment-title">
+        <img class="wear-moment-banner__image" src="images/zoom.webp" alt="">
+        <!-- <h2 class="wear-moment-banner__sr-only" id="wear-moment-title">Wear every moment</h2> -->
+        <div class="wear-moment-banner__marquee" aria-hidden="true">
+            <div class="wear-moment-banner__track">
+                <span>WEAR EVERY MOMENT</span>
+                <span>WEAR EVERY MOMENT</span>
+                <span>WEAR EVERY MOMENT</span>
+                <span>WEAR EVERY MOMENT</span>
+                <span>WEAR EVERY MOMENT</span>
+                <span>WEAR EVERY MOMENT</span>
+            </div>
+        </div>
+        <div class="wear-moment-banner__content">
+            <p>Celebrate the everyday and the extraordinary with pieces designed to move with you. Ethically crafted, effortlessly timeless—jewelry for every chapter of your story.</p>
             <a href="#">SHOP THE COLLECTION</a>
         </div>
-    </div>
-</section>
+    </section>
 
-<section class="social-proof" aria-labelledby="social-proof-title">
-    <div class="social-proof__inner">
-        <header class="social-proof__heading">
-            <p>FOLLOW US</p>
-            <h2 id="social-proof-title">@BROADCASTJEWELRY</h2>
-        </header>
+    <div class="site-footer">
+        <div class="site-footer__main">
+            <div class="site-footer__brand">
+                <h2>ABOUT THE BRAND</h2>
+                <p>All products in this store are for demo purposes only. They have been generously provided by Holuna Studio, Wolf Circus and Alohas.</p>
+                <div class="site-footer__socials">
+                    <a href="#" aria-label="Instagram">
+                        <svg class="site-footer__social-icon" aria-hidden="true" viewBox="0 0 24 24">
+                            <rect x="3.5" y="3.5" width="17" height="17" rx="4.5"></rect>
+                            <circle cx="12" cy="12" r="3.75"></circle>
+                            <circle cx="17.5" cy="6.8" r="0.7" fill="currentColor" stroke="none"></circle>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="TikTok">
+                        <svg class="site-footer__social-icon" aria-hidden="true" viewBox="0 0 24 24">
+                            <rect x="3.5" y="3.5" width="17" height="17" rx="4.5"></rect>
+                            <path d="M10 12a3 3 0 1 0 3 3V6c.33 1 1.6 3 4 3"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
 
-        <div class="social-proof__gallery" aria-label="Social media photo gallery">
-            <div class="social-proof__image">
-                <img src="final1.webp" alt="">
+            <div class="site-footer__links">
+                <h2>CUSTOMER CARE</h2>
+                <a href="#">Blog</a>
+                <a href="#">About</a>
+                <a href="#">FAQ</a>
+                <a href="#">Contact</a>
             </div>
-            <div class="social-proof__image">
-                <img src="final2.jpg" alt="">
-            </div>
-            <div class="social-proof__image">
-                <img src="final3.webp" alt="">
-            </div>
-            <div class="social-proof__image"><img src="final4.webp" alt=""></div>
-        </div>
 
-        <div class="social-proof__values">
-            <div class="social-proof__value">
-                <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-flare" viewBox="0 0 24 24"><path d="M11.456 2.665a.6.6 0 0 1 1.088 0l2.864 6.137a.6.6 0 0 0 .29.29l6.137 2.864a.6.6 0 0 1 0 1.088l-6.137 2.864a.6.6 0 0 0-.29.29l-2.864 6.137a.6.6 0 0 1-1.088 0l-2.864-6.137a.6.6 0 0 0-.29-.29l-6.137-2.864a.6.6 0 0 1 0-1.088l6.137-2.864a.6.6 0 0 0 .29-.29l2.864-6.137z" stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-                <h3>ETHICAL SOURCING</h3>
-                <p>Fully traceable supply chain</p>
+            <div class="site-footer__links">
+                <h2>RESOURCES</h2>
+                <a href="#">Jewelry Care</a>
+                <a href="#">Sizing</a>
+                <a href="#">Shipping Policy</a>
+                <a href="#">Refund Policy</a>
             </div>
-            <div class="social-proof__value">
-               <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-donation" viewBox="0 0 24 24"><path d="M16 6.28a2.28 2.28 0 0 1-.662 1.606c-.976.984-1.923 2.01-2.936 2.958a.597.597 0 0 1-.822-.017l-2.918-2.94a2.281 2.281 0 0 1 0-3.214 2.277 2.277 0 0 1 3.232 0L12 4.78l.106-.107A2.276 2.276 0 0 1 16 6.28z" stroke="#000" stroke-linejoin="round"></path><path d="m18 20 3.824-3.824a.6.6 0 0 0 .176-.424V10.5A1.5 1.5 0 0 0 20.5 9v0a1.5 1.5 0 0 0-1.5 1.5V15" stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path><path d="m18 16 .858-.858a.484.484 0 0 0 .142-.343v0a.485.485 0 0 0-.268-.433l-.443-.221a2 2 0 0 0-2.308.374l-.895.895a2 2 0 0 0-.586 1.414V20M6 20l-3.824-3.824A.6.6 0 0 1 2 15.752V10.5A1.5 1.5 0 0 1 3.5 9v0A1.5 1.5 0 0 1 5 10.5V15" stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path><path d="m6 16-.858-.858A.485.485 0 0 1 5 14.799v0c0-.183.104-.35.268-.433l.443-.221a2 2 0 0 1 2.308.374l.895.895a2 2 0 0 1 .586 1.414V20" stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-                <h3>GIVING BACK</h3>
-                <p>1% to orgs and communities</p>
-            </div>
-            <div class="social-proof__value">
-                <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-chat" viewBox="0 0 24 24"><path d="M7.5 22a5.5 5.5 0 1 0-4.764-2.75l-.461 2.475 2.475-.46A5.474 5.474 0 0 0 7.5 22z" stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path><path d="M15.282 17.898A7.946 7.946 0 0 0 18 16.93l3.6.67-.67-3.6A8 8 0 1 0 6.083 8.849" stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-                <h3>ON DEMAND STYLISTS</h3>
-                <p>Available everyday</p>
-            </div>
-        </div>
-    </div>
-</section>
 
-<section class="wear-moment-banner" aria-labelledby="wear-moment-title">
-    <img class="wear-moment-banner__image" src="zoom.webp" alt="">
-    <!-- <h2 class="wear-moment-banner__sr-only" id="wear-moment-title">Wear every moment</h2> -->
-    <div class="wear-moment-banner__marquee" aria-hidden="true">
-        <div class="wear-moment-banner__track">
-            <span>WEAR EVERY MOMENT</span>
-            <span>WEAR EVERY MOMENT</span>
-            <span>WEAR EVERY MOMENT</span>
-            <span>WEAR EVERY MOMENT</span>
-            <span>WEAR EVERY MOMENT</span>
-            <span>WEAR EVERY MOMENT</span>
-        </div>
-    </div>
-    <div class="wear-moment-banner__content">
-        <p>Celebrate the everyday and the extraordinary with pieces designed to move with you. Ethically crafted, effortlessly timeless—jewelry for every chapter of your story.</p>
-        <a href="#">SHOP THE COLLECTION</a>
-    </div>
-</section>
-
-<div class="site-footer">
-    <div class="site-footer__main">
-        <div class="site-footer__brand">
-            <h2>ABOUT THE BRAND</h2>
-            <p>All products in this store are for demo purposes only. They have been generously provided by Holuna Studio, Wolf Circus and Alohas.</p>
-            <div class="site-footer__socials">
-                <a href="#" aria-label="Instagram"><svg class="site-footer__social-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"></rect><circle cx="12" cy="12" r="3.75"></circle><circle cx="17.5" cy="6.8" r="0.7" fill="currentColor" stroke="none"></circle></svg></a>
-                <a href="#" aria-label="TikTok"><svg class="site-footer__social-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"></rect><path d="M10 12a3 3 0 1 0 3 3V6c.33 1 1.6 3 4 3"></path></svg></a>
+            <div class="site-footer__newsletter">
+                <h2>STAY IN TOUCH</h2>
+                <p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>
+                <div class="site-footer__form">
+                    <input name="name" type="text" placeholder="Name">
+                    <input name="email" type="email" placeholder="Email">
+                    <button type="button">JOIN</button>
+                </div>
             </div>
         </div>
 
-        <div class="site-footer__links">
-            <h2>CUSTOMER CARE</h2>
-            <a href="#">Blog</a>
-            <a href="#">About</a>
-            <a href="#">FAQ</a>
-            <a href="#">Contact</a>
-        </div>
-
-        <div class="site-footer__links">
-            <h2>RESOURCES</h2>
-            <a href="#">Jewelry Care</a>
-            <a href="#">Sizing</a>
-            <a href="#">Shipping Policy</a>
-            <a href="#">Refund Policy</a>
-        </div>
-
-        <div class="site-footer__newsletter">
-            <h2>STAY IN TOUCH</h2>
-            <p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>
-            <div class="site-footer__form">
-                <input name="name" type="text" placeholder="Name">
-                <input name="email" type="email" placeholder="Email">
-                <button type="button">JOIN</button>
+        <div class="site-footer__wordmark"><img src="images/broadcast1.webp" alt=""></div>
+        <div class="site-footer__bottom">
+            <div class="site-footer__selectors">
+                <button type="button">ENGLISH <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+                <button type="button">USD $ <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+            </div>
+            <div class="site-footer__legal">
+                <div>© broadcast-theme-main 2026</div>
+                <a href="#">Shipping Policy</a>
+                <a href="#">Refund Policy</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Powered by Shopify</a>
             </div>
         </div>
     </div>
-
-    <div class="site-footer__wordmark"><img src="broadcast1.webp" alt=""></div>
-
-    <div class="site-footer__bottom">
-        <div class="site-footer__selectors">
-            <button type="button">ENGLISH <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
-            <button type="button">USD $ <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
-        </div>
-        <div class="site-footer__legal">
-            <div>© broadcast-theme-main 2026</div>
-            <a href="#">Shipping Policy</a>
-            <a href="#">Refund Policy</a>
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a>
-            <a href="#">Powered by Shopify</a>
-        </div>
-    </div>
-</div>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
     <script src="scripted.js"></script>
 </body>
+
 </html>

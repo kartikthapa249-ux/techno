@@ -28,6 +28,39 @@ const heroSwiper = new Swiper('.slider', {
         clickable: true,
     },
 });
+
+const mobileMenuButton = document.querySelector('.mobile-menu-button');
+const mobileMenuClose = document.querySelector('.mobile-menu__close');
+const mobileMenuBackdrop = document.querySelector('.mobile-menu-backdrop');
+const mobileMenu = document.querySelector('.mobile-menu');
+
+function setMobileMenu(open) {
+    document.body.classList.toggle('mobile-menu-open', open);
+    if (mobileMenuButton) {
+        mobileMenuButton.setAttribute('aria-expanded', String(open));
+    }
+    if (mobileMenu) {
+        mobileMenu.setAttribute('aria-hidden', String(!open));
+    }
+}
+
+if (mobileMenuButton) {
+    mobileMenuButton.addEventListener('click', () => setMobileMenu(true));
+}
+
+if (mobileMenuClose) {
+    mobileMenuClose.addEventListener('click', () => setMobileMenu(false));
+}
+
+if (mobileMenuBackdrop) {
+    mobileMenuBackdrop.addEventListener('click', () => setMobileMenu(false));
+}
+
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+        setMobileMenu(false);
+    }
+});
 // 
 const ringSection = document.querySelector('.ring');
 if (ringSection) {

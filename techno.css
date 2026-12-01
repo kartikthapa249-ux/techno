@@ -249,6 +249,12 @@ a:hover {
     stroke-linejoin: round;
 }
 
+.mobile-menu-button,
+.mobile-menu-backdrop,
+.mobile-menu {
+    display: none;
+}
+
 
 .sale {
     color: #ef4444;
@@ -708,22 +714,24 @@ a:hover {
 .collection{
    display: grid;
    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
     background: #fcfbf9;
     gap: 28px;
     padding: 20px var(--page-gutter);
-    margin-bottom: 170px;
+    margin-bottom: 80px;
 }
 
 .img-box{
     position: relative;
     overflow: hidden;
-    height: 100%;
     width: 100%;
+    aspect-ratio: 3 / 4;
 }
 
 
 .img-content{
-    height: 500px;
+    min-width: 0;
+    height: auto;
 }
 
 
@@ -1486,7 +1494,7 @@ a:hover {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: opacity 0.5s ease;
+    transition: opacity 0.5s ease-out;
     opacity: 0;
 }
 
@@ -2323,4 +2331,640 @@ x
 
 .site-footer a {
     color: inherit;
+}
+
+
+@media (max-width: 768px) {
+    .header {
+        height: 64vh;
+    }
+
+    .top-bar {
+        display: none;
+    }
+
+    .announcment-bar {
+        height: 44px;
+        background: #dce8ef;
+    }
+
+    .ann-track p {
+        font-size: 12px;
+    }
+
+    .main-navbar {
+        grid-template-columns: 44px 1fr 44px;
+        padding: 14px 16px;
+    }
+
+    .nav-left,
+    .nav-right a[aria-label="Account"] {
+        display: none;
+    }
+
+    .nav-right {
+        display: flex;
+        gap: 12px;
+    }
+
+    .nav-right a {
+        display: none;
+    }
+
+    .nav-right a[aria-label="Search"],
+    .nav-right a[aria-label="Cart"] {
+        display: inline-flex;
+    }
+
+    .nav-right svg {
+        width: 21px;
+        height: 21px;
+    }
+
+    .logo {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .mobile-menu-button {
+        display: flex;
+        width: 44px;
+        height: 44px;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 7px;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        color: #fff;
+        cursor: pointer;
+    }
+
+    .mobile-menu-button span {
+        width: 22px;
+        height: 1.5px;
+        background: currentColor;
+    }
+
+    .mobile-menu-button span:last-child {
+        width: 16px;
+    }
+
+    .mobile-menu-backdrop {
+        position: fixed;
+        inset: 44px 0 0;
+        z-index: 100;
+        display: block;
+        background: rgba(0, 0, 0, 0.32);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 220ms ease;
+    }
+
+    .mobile-menu {
+        position: fixed;
+        top: 44px;
+        bottom: 0;
+        left: 0;
+        z-index: 101;
+        display: flex;
+        width: min(88vw, 390px);
+        flex-direction: column;
+        overflow-y: auto;
+        background: #fff;
+        color: #111;
+        transform: translateX(-100%);
+        transition: transform 280ms ease;
+    }
+
+    body.mobile-menu-open .mobile-menu-backdrop {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    body.mobile-menu-open .mobile-menu {
+        transform: translateX(0);
+    }
+
+    .mobile-menu__header {
+        display: flex;
+        height: 80px;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 18px 0 20px;
+    }
+
+    .mobile-menu__logo {
+        color: #111;
+        font-family: "Bricolage Grotesque", sans-serif;
+        font-size: 31px;
+    }
+
+    .mobile-menu__close {
+        position: relative;
+        width: 44px;
+        height: 44px;
+        border: 0;
+        background: transparent;
+    }
+
+    .mobile-menu__close span {
+        position: absolute;
+        top: 21px;
+        left: 11px;
+        width: 22px;
+        height: 1.5px;
+        background: #111;
+        transform: rotate(45deg);
+    }
+
+    .mobile-menu__close span:last-child {
+        transform: rotate(-45deg);
+    }
+
+    .mobile-menu__links {
+        display: flex;
+        flex-direction: column;
+        padding: 12px 20px 20px;
+        border-bottom: 1px solid #dedede;
+    }
+
+    .mobile-menu__links a {
+        color: #111;
+        font-family: "DM Sans", sans-serif;
+        font-size: 29px;
+        line-height: 1.48;
+    }
+
+    .mobile-menu__links .mobile-menu__sale {
+        color: #ef2a2a;
+    }
+
+    .mobile-menu__arrivals {
+        padding: 22px 20px 18px;
+        border-bottom: 1px solid #dedede;
+    }
+
+    .mobile-menu__arrivals p {
+        margin: 0 0 14px;
+        font-family: "DM Sans", sans-serif;
+        font-size: 14px;
+    }
+
+    .mobile-menu__arrivals a {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        color: #111;
+        font-family: "DM Sans", sans-serif;
+        font-size: 15px;
+        line-height: 1.2;
+    }
+
+    .mobile-menu__arrivals a + a {
+        margin-top: 10px;
+    }
+
+    .mobile-menu__arrivals img {
+        width: 64px;
+        height: 64px;
+        object-fit: cover;
+    }
+
+    .mobile-menu__socials {
+        display: flex;
+        flex-direction: column;
+        gap: 17px;
+        padding: 20px;
+        border-bottom: 1px solid #dedede;
+    }
+
+    .mobile-menu__socials a {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        color: #111;
+        font-family: "DM Sans", sans-serif;
+        font-size: 16px;
+    }
+
+    .mobile-menu__socials i {
+        width: 22px;
+        font-size: 21px;
+        text-align: center;
+    }
+
+    .mobile-menu__settings {
+        display: flex;
+        gap: 12px;
+        margin-top: auto;
+        padding: 20px;
+    }
+
+    .mobile-menu__settings button {
+        min-height: 44px;
+        padding: 0 14px;
+        border: 0;
+        background: transparent;
+        color: #111;
+        font-family: "DM Sans", sans-serif;
+        font-size: 15px;
+    }
+
+    .mobile-menu__settings button i {
+        margin-right: 8px;
+    }
+
+    :root {
+        --page-gutter: 16px;
+    }
+
+    .hero-content,
+    .hero-content-right {
+        right: 16px;
+        left: 16px;
+        text-align: center;
+    }
+
+    .hero-content {
+        top: 72%;
+    }
+
+    .hero-content-right {
+        top: 42%;
+    }
+
+    .hero-content h1,
+    .hero-content-right h1 {
+        font-size: 28px;
+        line-height: 1.05;
+    }
+
+    .hero-content p,
+    .hero-content-right p {
+        font-size: 14px;
+    }
+
+    .hero-btns,
+    .hero-btns1 {
+        justify-content: center;
+    }
+
+    .btn-dark,
+    .btn-light,
+    .btn-light1 {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .earings {
+        display: grid;
+        grid-template-columns: 1fr;
+        text-align: left;
+        padding: 32px 20px;
+        overflow: hidden;
+        border-radius: 20px 20px 0 0;
+        background: #fcfbf9;
+    }
+
+    .earings-track {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-start;
+        column-gap: 12px;
+        row-gap: 4px;
+        margin-top: 20px;
+        font-size: clamp(24px, 7vw, 32px);
+        line-height: 1.15;
+    }
+
+    .earings-track span {
+        flex: 0 0 auto;
+        white-space: nowrap;
+    }
+
+    .earings-track img {
+        flex: 0 0 64px;
+        width: 64px;
+        height: 56px;
+        margin-top: 0;
+        object-fit: contain;
+    }
+
+    .collection {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        gap: 36px;
+        margin-bottom: 0;
+        padding: 12px 16px;
+    }
+
+    .img-content {
+        height: auto;
+    }
+
+    .img-box {
+        aspect-ratio: 4 / 5;
+    }
+
+    .collection h3 {
+        margin-bottom: 8px;
+        font-size: 18px;
+    }
+
+    .collection p {
+        margin-bottom: 12px;
+    }
+
+    .collection a {
+        margin-top: 0;
+    }
+
+    .split {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        margin-top: 24px;
+        padding: 32px 16px 48px;
+    }
+
+    .split-img {
+        aspect-ratio: 4 / 5;
+    }
+
+    .split-content h2 {
+        font-size: 30px;
+    }
+
+    .split-content p {
+        font-size: 14px;
+    }
+
+    .ticker,
+    .ticker1 {
+        height: 60px;
+        padding: 20px 0;
+    }
+
+    .ring {
+        margin-top: 48px;
+        margin-left: 16px;
+    }
+
+    .ring-head {
+        padding-right: 16px;
+    }
+
+    .ring-tabs {
+        gap: 12px;
+        margin-right: 0;
+    }
+
+    .ring-tabs button {
+        margin-top: 20px;
+        font-size: 12px;
+    }
+
+    .ring-row {
+        gap: 12px;
+        padding-right: 16px;
+    }
+
+    .promo,
+    .product,
+    .necklace-row .promo,
+    .necklace-row .product {
+        flex-basis: 74vw;
+    }
+
+    .video-section {
+        min-height: 62vh;
+        margin-top: 36px;
+    }
+
+    .video-text {
+        padding: 40px 16px;
+    }
+
+    .video-text h2 {
+        font-size: 34px;
+    }
+
+    .video-text p {
+        font-size: 14px;
+    }
+
+    .press-section {
+        padding: 48px 16px;
+    }
+
+    .press-copy-swiper p {
+        font-size: 19px;
+    }
+
+    .press-thumbs .swiper-slide {
+        min-height: 58px;
+    }
+
+    .necklace {
+        padding: 40px 16px;
+        margin-top: 0;
+    }
+
+    .necklace-track {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .necklace-img {
+        min-height: 520px;
+    }
+
+    .necklace-overlay {
+        padding: 20px;
+    }
+
+    .necklace-overlay h2 {
+        font-size: 29px;
+    }
+
+    .necklace-overlay p {
+        font-size: 14px;
+    }
+
+    .multi-section {
+        height: 520px;
+        margin-top: 36px;
+    }
+
+    .multi-card .text-slid {
+        font-size: 16px;
+    }
+
+    .kali-row,
+    .zoom {
+        grid-template-columns: 1fr;
+    }
+
+    .kali-promo {
+        min-height: 68vh;
+    }
+
+    .kali-shop {
+        padding: 40px 16px;
+    }
+
+    .kali-shop h2 {
+        margin-bottom: 24px;
+    }
+
+    .kali-products {
+        gap: 12px;
+    }
+
+    .kali-badges span {
+        padding: 7px 9px;
+        font-size: 11px;
+    }
+
+    .kali-info .name {
+        font-size: 14px;
+    }
+
+    .story-section {
+        min-height: 760px;
+    }
+
+    .story-image--necklace {
+        top: 6%;
+        left: 6%;
+        width: 31%;
+        height: 24%;
+    }
+
+    .story-image--portrait {
+        top: 45%;
+        left: 4%;
+        width: 43%;
+        height: 34%;
+    }
+
+    .story-image--hands {
+        top: 8%;
+        right: 5%;
+        width: 43%;
+        height: 34%;
+    }
+
+    .story-image--model {
+        top: 48%;
+        right: 4%;
+        width: 43%;
+        height: 32%;
+    }
+
+    .story-copy {
+        top: 34%;
+        z-index: 2;
+    }
+
+    .story-copy h1 {
+        font-size: 31px;
+        line-height: 1.12;
+    }
+
+    .story-copy h1 br {
+        display: none;
+    }
+
+    .story-actions {
+        gap: 8px;
+    }
+
+    .story-actions a {
+        padding: 11px 14px;
+        font-size: 11px;
+    }
+
+    .story-description {
+        top: 82%;
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .zoom-products-panel,
+    .zoom-hero {
+        min-height: 72vh;
+    }
+
+    .zoom-hero-copy h2 {
+        font-size: 34px;
+    }
+
+    .zoom-hero-copy p {
+        font-size: 15px;
+    }
+
+    .social-proof {
+        padding: 48px 16px;
+    }
+
+    .social-proof__gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .social-proof__values {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 36px;
+        margin-top: 48px;
+    }
+
+    .wear-moment-banner {
+        min-height: 580px;
+    }
+
+    .wear-moment-banner__track span {
+        font-size: 58px;
+    }
+
+    .wear-moment-banner__content p {
+        font-size: 15px;
+    }
+
+    .site-footer {
+        padding: 48px 16px 24px;
+    }
+
+    .site-footer__main {
+        grid-template-columns: 1fr;
+        gap: 42px;
+    }
+
+    .site-footer__links {
+        gap: 16px;
+    }
+
+    .site-footer__wordmark {
+        margin: 48px 0 36px;
+    }
+
+    .site-footer__bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .site-footer__selectors {
+        width: 100%;
+    }
+
+    .site-footer__selectors button {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .site-footer__legal {
+        justify-content: flex-start;
+        line-height: 1.5;
+    }
 }
