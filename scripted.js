@@ -28,6 +28,58 @@ const heroSwiper = new Swiper('.slider', {
         clickable: true,
     },
 });
+// 
+const ringSection = document.querySelector('.ring');
+if (ringSection) {
+    const categoryTabs = ringSection.querySelectorAll('[data-product-target]');
+    const productRows = ringSection.querySelectorAll('[data-product-view]');
+    let activeRow = Array.from(productRows).find((row) => !row.hidden);
+    let transitionTimer;
+    let fadeInFrame;
+    let transitionId = 0;
+
+    categoryTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+            const selectedCategory = tab.dataset.productTarget;
+            const nextRow = Array.from(productRows).find((row) => row.dataset.productView === selectedCategory);
+
+            categoryTabs.forEach((categoryTab) => {
+                categoryTab.setAttribute('aria-pressed', String(categoryTab === tab));
+            });
+
+            if (!nextRow || !activeRow) return;
+
+            transitionId += 1;
+            const currentTransitionId = transitionId;
+            clearTimeout(transitionTimer);
+            cancelAnimationFrame(fadeInFrame);
+
+            if (nextRow === activeRow) {
+                activeRow.classList.remove('is-fading');
+                return;
+            }
+
+            const previousRow = activeRow;
+            previousRow.classList.add('is-fading');
+            transitionTimer = setTimeout(() => {
+                if (currentTransitionId !== transitionId) return;
+
+                previousRow.hidden = true;
+                nextRow.hidden = false;
+                nextRow.classList.add('is-fading');
+                activeRow = nextRow;
+
+                fadeInFrame = requestAnimationFrame(() => {
+                    fadeInFrame = requestAnimationFrame(() => {
+                        if (currentTransitionId === transitionId) {
+                            nextRow.classList.remove('is-fading');
+                        }
+                    });
+                });
+            }, 250);
+        });
+    });
+}
 
 const pressThumbs = new Swiper('.press-thumbs', {
     slidesPerView: 6,

@@ -991,13 +991,20 @@ a:hover {
 }
 
 
-.ring-tabs a{
+.ring-tabs button {
+    border: 0;
+    padding: 0;
+    background: transparent;
+    font: inherit;
     font-size: 14px;
-    color: #000;    
-    text-decoration: underline;
-    align-items: center;
+    color: #000;
+    cursor: pointer;
     margin-top: 40px;
-    
+}
+
+.ring-tabs button[aria-pressed="true"] {
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 
@@ -1008,6 +1015,37 @@ a:hover {
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 250ms ease, transform 250ms ease;
+}
+
+.ring-row.is-fading {
+    opacity: 0;
+    transform: translateY(8px);
+    pointer-events: none;
+}
+
+.ring-row[hidden] {
+    display: none;
+}
+
+.necklace-row .promo,
+.necklace-row .product {
+    flex-basis: clamp(300px, 26vw, 480px);
+}
+
+.necklace-row .ring-box {
+    aspect-ratio: 4 / 5;
+}
+
+.necklace-row .info .price {
+    color: #777;
+}
+
+.necklace-row .swatches .selected {
+    outline: 2px solid #d6aa22;
+    outline-offset: 2px;
 }
 
 
@@ -1017,27 +1055,37 @@ a:hover {
 
 .promo {
     position: relative;
-    flex: 0 0 22%;
+    flex: 0 0 clamp(260px, 26%, 420px);
     scroll-snap-align: start;
 }
 
 
 .product {
-    flex: 0 0 22%;
+    flex: 0 0 clamp(260px, 26%, 420px);
     scroll-snap-align: start;
 }
 
 
 .ring-box img {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;                
+    object-fit: cover;
+    object-position: center;
     display: block;
 }
 
 
 .ring-box {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    aspect-ratio: 4/ 5;
+}
+.ring-row .promo .ring-box {
     height: 100%;
+    aspect-ratio: auto;
 }
 
 
@@ -1079,6 +1127,7 @@ a:hover {
 .swap-box img {
     position: absolute;
     inset: 0;                         
+    width: 100%;
     height: 100%;
     object-fit: cover;
     transition: opacity 1.4s ease;    

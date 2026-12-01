@@ -168,13 +168,13 @@
             <h3>Exceptional Pieces</h3>
             <p>Soon-to-be staples in your rotation</p>
         </div>
-            <div class="ring-tabs">
-            <a href="#">RINGS</a>
-            <a href="#">NECKLACES</a>
+        <div class="ring-tabs" role="group" aria-label="Product categories">
+            <button type="button" data-product-target="rings" aria-pressed="true">RINGS</button>
+            <button type="button" data-product-target="necklaces" aria-pressed="false">NECKLACES</button>
         </div>
     </div>
 
-    <div class="ring-row">
+    <div class="ring-row" data-product-view="rings">
 
         <div class="promo">
             <div class="ring-box">
@@ -266,6 +266,75 @@
             </div>
         </div>
        
+    </div>
+
+    <div class="ring-row necklace-row" data-product-view="necklaces" hidden>
+        <div class="promo">
+            <div class="ring-box">
+                <img src="chinki.webp" alt="Green gemstone and pearl necklace">
+            </div>
+            <div class="promo-text">
+                <p>14k solid gold essentials, sterling silver statement pieces and more.</p>
+                <a href="#">SHOP ALL</a>
+            </div>
+        </div>
+        <div class="product">
+            <div class="swap-box">
+                <img src="chinki1.webp" alt="">
+                <img src="chinki1.1.webp" alt="Gold necklace with a rectangular pendant">
+            </div>
+            <div class="info">
+                <p class="name">Sonder Necklace in Gold</p>
+                <p class="price">$140.00</p>
+                <div class="swatches">
+                    <span class="gold selected"></span>
+                    <span class="silver"></span>
+                </div>
+            </div>
+        </div>
+        <div class="product">
+            <div class="swap-box">
+                <img src="chinki3.webp" alt="">
+                <img src="chinki3.1.webp" alt="Gold necklace with a round pendant">
+            </div>
+            <div class="info">
+                <p class="name">Womankind Necklace in Gold</p>
+                <p class="price">$140.00</p>
+                <div class="swatches">
+                    <span class="gold selected"></span>
+                    <span class="silver"></span>
+                </div>
+
+            </div>
+        </div>
+        <div class="product">
+            <div class="swap-box">
+                <img src="chinki4.webp" alt="">
+                <img src="chinki4.1.webp" alt="Gold beaded necklace worn with a white shirt">
+            </div>
+            <div class="info">
+                <p class="name">Beaded Necklace in Gold</p>
+                <p class="price">$140.00</p>
+                <div class="swatches">
+                    <span class="gold selected"></span>
+                    <span class="silver"></span>
+                </div>
+            </div>
+        </div>
+        <div class="product">
+            <div class="swap-box">
+                <img src="chinki5.webp" alt="">
+                <img src="chinki5.1.webp" alt="Layered gold necklace with a pearl pendant">
+            </div>
+            <div class="info">
+                <p class="name">Pearl Necklace in Gold</p>
+                <p class="price">$140.00</p>
+                <div class="swatches">
+                    <span class="gold selected"></span>
+                    <span class="silver"></span>
+                </div>
+            </div>
+        </div>
     </div>
 </section>
 
